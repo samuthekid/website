@@ -5,14 +5,16 @@
 @media (prefers-color-scheme: dark) { :root { --accent: #d2b070; } }
 
 /* Hero: poster image, live landscape iframe on top, then a veil so text keeps WCAG AA contrast in both schemes. */
-:root { --veil: rgba(250, 247, 240, 0.8); --hero-text: #1d1d1f; --hero-soft: #48484a; }
-@media (prefers-color-scheme: dark) { :root { --veil: rgba(24, 24, 26, 0.82); --hero-text: #f5f5f7; --hero-soft: #d1d1d6; } }
+:root { --veil: rgba(250, 247, 240, 0.6); --hero-text: #1d1d1f; --hero-soft: #48484a; }
+@media (prefers-color-scheme: dark) { :root { --veil: rgba(24, 24, 26, 0.65); --hero-text: #f5f5f7; --hero-soft: #d1d1d6; } }
 
 .hero {
   position: relative;
   overflow: hidden; /* header sits outside <main>, so it is already full width: no 100vw trick */
   text-align: center;
   padding: 72px 24px 56px;
+  min-height: min(75vh, 620px);
+  display: flex; align-items: center; justify-content: center;
   background: url("images/hero.jpg") center / cover no-repeat;
   color: var(--hero-text);
 }
@@ -22,7 +24,7 @@
 .hero-inner { position: relative; z-index: 1; }
 .logo { width: 128px; max-width: 100%; height: auto; border-radius: 28px; box-shadow: var(--shadow); }
 .hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; letter-spacing: -0.02em; margin: 20px 0 6px; }
-.tagline { color: var(--hero-soft); font-size: 1.15rem; margin: 0 0 28px; }
+.tagline { color: var(--hero-soft); font-size: 1.15rem; font-weight: 700; margin: 0 0 28px; }
 .hero .store-buttons { margin-bottom: 16px; }
 .links { margin: 0; font-size: 0.95rem; }
 .links a { color: var(--hero-text); text-decoration: underline; display: inline-block; padding: 12px 8px; }
