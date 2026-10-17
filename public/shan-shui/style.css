@@ -4,7 +4,7 @@
 :root { --accent: #8a6d3b; }
 @media (prefers-color-scheme: dark) { :root { --accent: #d2b070; } }
 
-/* Hero: poster image, live landscape iframe on top, then a veil so text keeps WCAG AA contrast in both schemes. */
+/* Hero: still image, then a veil so text keeps WCAG AA contrast in both schemes. */
 :root { --veil: rgba(250, 247, 240, 0.6); --hero-text: #1d1d1f; --hero-soft: #48484a; }
 @media (prefers-color-scheme: dark) { :root { --veil: rgba(24, 24, 26, 0.65); --hero-text: #f5f5f7; --hero-soft: #d1d1d6; } }
 
@@ -13,13 +13,11 @@
   overflow: hidden; /* header sits outside <main>, so it is already full width: no 100vw trick */
   text-align: center;
   padding: 72px 24px 56px;
-  min-height: min(75vh, 620px);
+  min-height: min(90vh, 820px);
   display: flex; align-items: center; justify-content: center;
   background: url("images/hero.jpg") center / cover no-repeat;
   color: var(--hero-text);
 }
-.hero-live { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; opacity: 0; transition: opacity 1.2s ease; }
-.hero-live.ready { opacity: 1; }
 .hero::after { content: ""; position: absolute; inset: 0; background: var(--veil); pointer-events: none; }
 .hero-inner { position: relative; z-index: 1; }
 .logo { width: 128px; max-width: 100%; height: auto; border-radius: 28px; box-shadow: var(--shadow); }
