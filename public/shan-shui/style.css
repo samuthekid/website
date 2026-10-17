@@ -24,7 +24,7 @@
 .hero-inner { position: relative; z-index: 1; }
 .logo { width: 128px; max-width: 100%; height: auto; border-radius: 28px; box-shadow: var(--shadow); }
 .hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; letter-spacing: -0.02em; margin: 20px 0 6px; }
-.tagline { color: var(--hero-soft); font-size: 1.15rem; font-weight: 700; margin: 0 0 28px; }
+.tagline { color: var(--hero-text); font-size: 1.15rem; font-weight: 700; margin: 0 0 28px; }
 .hero .store-buttons { margin-bottom: 16px; }
 .links { margin: 0; font-size: 0.95rem; }
 .links a { color: var(--hero-text); text-decoration: underline; display: inline-block; padding: 12px 8px; }
