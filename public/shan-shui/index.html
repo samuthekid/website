@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shan Shui Animated Wallpaper — A living ink landscape for your Mac</title>
+  <meta name="description" content="An endless Chinese ink landscape that drifts slowly across your Mac desktop. A new mountain scene each time. Small, quiet, and light on your Mac." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shan Shui Animated Wallpaper — A living ink landscape for your Mac" />
+  <meta property="og:description" content="An endless Chinese ink landscape that drifts slowly across your desktop. A new scene each time." />
+  <meta property="og:url" content="https://samuapps.dev/shan-shui/" />
+  <meta property="og:image" content="https://samuapps.dev/shan-shui/images/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../shared/shared.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="../shared/components.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="hero">
+    <!-- Live upstream landscape behind the hero; src is set by script.js (skipped for reduced motion), hero.jpg is the poster. -->
+    <iframe class="hero-live" data-src="landscape/" title="" aria-hidden="true" tabindex="-1" loading="lazy"></iframe>
+    <div class="hero-inner">
+      <img class="logo" src="logo.png" alt="Shan Shui Animated Wallpaper app icon" width="128" height="128" />
+      <h1>Shan Shui Animated Wallpaper</h1>
+      <p class="tagline">A living ink landscape for your desktop.</p>
+
+      <div class="store-buttons">
+        <!-- TODO: App Store URL -->
+        <store-button href="#" note="Download on the" cta="Mac App Store"></store-button>
+      </div>
+      <p class="links"><a href="https://github.com/samuthekid/mac-shan-shui-wallpaper">View on GitHub</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="row reveal">
+      <div>
+        <h2>What it is</h2>
+        <p>
+          Mountains, mist, water, trees and small houses drift past slowly, drawn
+          in Chinese ink style on your desktop background. The scene is made at
+          random, so you never see the same view twice.
+        </p>
+      </div>
+      <figure><img src="images/scene-1.jpg" width="640" height="400" loading="lazy" alt="An ink mountain with pine trees on warm paper" /></figure>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>Make it yours</h2>
+        <ul class="points">
+          <li><strong>Slow and calm.</strong> Use the Speed slider to go slower or faster.</li>
+          <li><strong>Your density.</strong> Put fewer or more things in the scene.</li>
+          <li><strong>Export a frame.</strong> Save the current view as a PNG.</li>
+          <li><strong>Pause.</strong> Freeze the picture and stop all work, then resume.</li>
+        </ul>
+      </div>
+      <figure><img src="images/menu.jpg" width="600" height="450" loading="lazy" alt="The app menu with Pause, Speed, Density, Export Frame and More" /></figure>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>Quiet on your Mac</h2>
+        <ul class="points">
+          <li><strong>Every display.</strong> Works on all connected screens.</li>
+          <li><strong>Light on your Mac.</strong> A native app with very low CPU and memory use.</li>
+          <li><strong>Private.</strong> No data, no network, no ads, no purchases.</li>
+        </ul>
+        <p>
+          It lives in the menu bar, with no Dock icon and no window. The landscape
+          shows behind your icons. It changes your desktop picture (to plain paper, for
+          Mission Control) only if you choose Apply App Background in the menu and press This Space. Quit the app and your normal wallpaper is back.
+        </p>
+      </div>
+      <figure><img src="images/scene-3.jpg" width="640" height="400" loading="lazy" alt="Quiet hills by still water with plenty of open space" /></figure>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>Credit</h2>
+        <p>
+          This project would not be possible without the amazing work of Lingdong
+          Huang. You can check the original repo
+          <a href="https://github.com/LingDong-/shan-shui-inf">here</a>.
+        </p>
+      </div>
+      <figure><img src="images/hero.jpg" width="1200" height="750" loading="lazy" alt="A long ink landscape of layered mountains and mist" /></figure>
+    </section>
+  </main>
+
+  <site-footer>
+    <a href="https://github.com/samuthekid/mac-shan-shui-wallpaper">GitHub</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/samuthekid/mac-shan-shui-wallpaper/issues">Support</a>
+  </site-footer>
+</body>
+
+</html>

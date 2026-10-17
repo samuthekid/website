@@ -6,3 +6,9 @@ samu.code-workspace
 !.dev.vars.example
 .env*
 !.env.example
+
+.DS_Store
+*.pem
+*.p8
+*.key
+pii-review.*
