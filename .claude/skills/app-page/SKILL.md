@@ -72,14 +72,14 @@ Usual reasons for less than 100: a heavy logo or hero picture, no `width` and `h
 
 1. Give the user a short list: what is ready, and what they must do before and after. Wait for a clear yes. A push to `main` publishes.
 2. Commit, with `lastmod.json`. Bring the work to `main`.
-3. In the folder that has `main`: `npm run release`. It pushes (the tests run first), waits until the site is live, tells Bing, and checks the GitHub repos of the apps. A `WARNING` does not stop anything: tell the user.
+3. In the folder that has `main`: `npm run release`. It pushes (the tests run first), waits for the Cloudflare build and the live site, tells Bing, and checks the GitHub repos of the apps. A `WARNING` does not stop anything: tell the user.
 4. `BASE=https://samuapps.dev npm run test:lighthouse -- /<app>/`, for the live site.
 
 ## 6. After the deploy
 
 You check, the user does. Give one step at a time, with the exact text to paste.
 
-- GitHub repo of the app: the About box has the description, the website `https://samuapps.dev/<app>/` and the topics, and the README has the link. `npm run release` checks the website and the README. Look at the topics with `gh api repos/samuthekid/<repo>`. Topics can take a minute to update.
+- GitHub repo of the app: the About box has the description, the website `https://samuapps.dev/<app>/` and the topics, and the README has the link. `npm run release` checks all of this and shows a `WARNING` for what is missing. To check again: `node tests/live.mjs`. Topics can take a minute to update.
 - Google Search Console: paste the new address in "Inspect any URL" and press REQUEST INDEXING. The English page is enough. Google shows no list of requests.
 - The sitemap needs no new submission. "Couldn't fetch" (Google) and "Processing" (Bing) are normal in the first days.
 - Bing: nothing to do, IndexNow told it.
