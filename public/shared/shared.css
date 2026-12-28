@@ -7,7 +7,7 @@
   --text: #1d1d1f;
   --text-soft: #6e6e73;
   --border: #e3e3e6;
-  --accent: #0a84ff;
+  --accent: #0066cc;
   --btn-bg: #1d1d1f;
   --btn-text: #ffffff;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
@@ -20,6 +20,7 @@
     --text: #f5f5f7;
     --text-soft: #aeaeb2;
     --border: #3a3a3c;
+    --accent: #0a84ff;
     --btn-bg: #ffffff;
     --btn-text: #000000;
     --shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
@@ -114,4 +115,16 @@ footer .dot { margin: 0 10px; }
 .prose h1 { font-size: 2.4rem; margin-bottom: 4px; }
 .prose .updated { color: var(--text-soft); margin-top: 0; }
 .prose h2 { font-size: 1.3rem; margin-top: 36px; text-align: left; }
-.prose a { color: var(--accent); }
+.prose a:not(.store-btn) { color: var(--accent); }
+.prose .download { margin-top: 48px; border-top: 1px solid var(--border); }
+
+/* Break Japanese between phrases and Korean between words. */
+:lang(ja) :is(h1, h2, h3, .tagline, .app-card__tagline) { word-break: auto-phrase; }
+:lang(ko) { word-break: keep-all; }
+
+/* ---------- Questions and answers (Faq.astro) ---------- */
+.faq { max-width: 680px; margin: 0 auto; padding: 48px 0; }
+.faq h2 { margin: 0 0 28px; text-align: center; }
+.faq-list > div { padding: 18px 0; border-top: 1px solid var(--border); }
+.faq h3 { margin: 0; font-size: 1rem; font-weight: 600; text-align: left; }
+.faq p { margin: 4px 0 0; color: var(--text-soft); text-align: left; }

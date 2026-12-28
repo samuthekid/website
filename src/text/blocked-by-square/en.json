@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare: lock your Mac's keyboard and mouse",
+  "description": "Step away. Let the agents cook. A glass square blocks all keyboard and mouse input on your Mac, so people can look, but not touch.",
+  "h1": "Step away.<br />Let the agents cook.",
+  "sub": "Block every keystroke and click on your Mac — look, but don't touch.",
+  "store": [
+    "Download for",
+    "macOS"
+  ],
+  "hint": "see the glass square? — that's the lock",
+  "phrases": [
+    [
+      "don't touch 🚫",
+      "only look 👀"
+    ],
+    [
+      "agents working 🤖",
+      "hands off ✋"
+    ],
+    [
+      "back in 5 ⏳",
+      "look, don't touch 👀"
+    ],
+    [
+      "do not disturb 🔒",
+      "it's still running ▶️"
+    ]
+  ],
+  "why": {
+    "title": "Why?",
+    "text": "Because the moment you step away is the moment something gets touched.",
+    "cards": [
+      [
+        "Coffee run",
+        "Your agents are mid-task. Lock it, grab a refill, come back to finished work."
+      ],
+      [
+        "The cat",
+        "She walks across keyboards. Now she walks across a glass square instead."
+      ],
+      [
+        "Tiny hands",
+        "The toddler wants to \"help.\" Let them mash the trackpad, consequence-free."
+      ],
+      [
+        "Helpful coworker",
+        "Stop the over-eager teammate from \"just fixing one thing\" on your machine."
+      ],
+      [
+        "Bio break",
+        "Walk away from a long run without a lock screen swallowing the output."
+      ],
+      [
+        "Screen sharing",
+        "Present live logs and agents without anyone — including you — fat-fingering input."
+      ],
+      [
+        "Hot desk",
+        "Mark your machine \"in use, hands off\" while you're in a meeting nearby."
+      ],
+      [
+        "Petty revenge",
+        "Hand your laptop to the friend who rearranges your icons. Good luck."
+      ]
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "text": "Three keys. Zero windows in your way.",
+    "steps": [
+      [
+        "Hit the shortcut",
+        "Press <kbd>⌘⇧L</kbd> from anywhere — or click <strong>Lock Now</strong> in the menu bar."
+      ],
+      [
+        "Input is sealed",
+        "Every keyboard and mouse event is swallowed system-wide. Your work keeps running, fully visible behind the glass."
+      ],
+      [
+        "Press <kbd>ESC</kbd> to release",
+        "By default (Max), your Mac locks the moment you leave. Switch to Low to just unblock."
+      ]
+    ],
+    "alt": "The glass square over a Mac desktop, with the cursor inside it and the text: don't touch, only look."
+  },
+  "features": {
+    "title": "Built for people who leave the keyboard running",
+    "text": "A tiny menu-bar app. No Dock icon, no clutter.",
+    "cards": [
+      [
+        "Two security modes",
+        "Max (the default) locks your Mac the instant you hit ESC — nothing gets through. Low just blocks input."
+      ],
+      [
+        "Every display",
+        "The lock covers all your monitors at once. The square follows your cursor across them."
+      ],
+      [
+        "Your words",
+        "Customize both lines of text, their colors, size and opacity — per light and dark mode."
+      ],
+      [
+        "Your shortcut",
+        "Pick any global hotkey to arm the lock. The default is ⌘⇧L; change it in seconds."
+      ],
+      [
+        "Official Apple Glass API",
+        "Built on Apple's native glass effect — the square looks like it belongs in macOS, because it's made of the real thing. Real Liquid Glass on macOS 26+. Older versions get a matching fallback."
+      ],
+      [
+        "Open at login",
+        "Launches quietly with your Mac and waits in the menu bar until you need it."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": [
+      [
+        "What is BlockedBySquare?",
+        "BlockedBySquare is a free Mac menu bar app that blocks all keyboard and mouse input. Your work keeps running and stays visible on the screen."
+      ],
+      [
+        "How is BlockedBySquare different from the Mac lock screen?",
+        "The lock screen hides your work. BlockedBySquare keeps it in view and only blocks the keyboard and the mouse."
+      ],
+      [
+        "How do I lock the keyboard and mouse on my Mac?",
+        "With BlockedBySquare, press ⌘⇧L or choose Lock Now in the menu bar. Press ESC to release. In Max mode, ESC also locks your Mac. In Low mode, it only unblocks."
+      ],
+      [
+        "Why does BlockedBySquare need Accessibility access?",
+        "macOS asks for it in every app that blocks the keyboard and the mouse. No key press is recorded, stored or sent."
+      ],
+      [
+        "What does BlockedBySquare need?",
+        "BlockedBySquare needs macOS 13 or later and a Mac with Apple silicon. The app is signed, notarized by Apple and in English."
+      ]
+    ]
+  },
+  "end": {
+    "title": "Don't touch my Mac.",
+    "text": "Free. Notarized. macOS 13+ on Apple Silicon."
+  }
+}

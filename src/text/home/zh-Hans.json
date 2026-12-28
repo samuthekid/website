@@ -1,0 +1,11 @@
+{
+  "title": "Samuel：Mac 小应用",
+  "description": "你好，我是 Samuel。我没有个人网站，但我做软件：BlockedBySquare、Shan Shui Animated Wallpaper 和 Human Entertainer，均为 Mac 应用。",
+  "h1": "👋 你好，我是 Samuel。<br />我没有个人网站，<br />但我做软件",
+  "apps": "App",
+  "taglines": {
+    "blocked-by-square": "锁住 Mac，请勿触碰。",
+    "shan-shui": "流动的水墨山水。",
+    "human-entertainer": "别让你的人类无聊。"
+  }
+}

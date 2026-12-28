@@ -1,0 +1,11 @@
+{
+  "title": "Samuel: Mac용 작은 앱",
+  "description": "안녕하세요, Samuel입니다. 개인 웹사이트는 없지만 소프트웨어를 만듭니다. Mac용 앱: BlockedBySquare, Shan Shui Animated Wallpaper, Human Entertainer.",
+  "h1": "👋 안녕하세요, Samuel입니다.<br />개인 웹사이트는 없지만<br />소프트웨어를 만듭니다",
+  "apps": "앱",
+  "taglines": {
+    "blocked-by-square": "Mac을 잠그세요. 손대지 마세요.",
+    "shan-shui": "살아 움직이는 수묵 산수화.",
+    "human-entertainer": "당신의 인간을 즐겁게 해 주세요."
+  }
+}

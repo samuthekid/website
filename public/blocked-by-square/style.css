@@ -72,7 +72,7 @@ h2 {
 .term__bar span {
   margin-left: 8px;
   font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .term__body {
@@ -95,7 +95,7 @@ h2 {
 .t-ok   { color: #28c840; }
 .t-info { color: #5ac8fa; }
 .t-warn { color: #febc2e; }
-.t-dim  { color: rgba(201, 212, 227, 0.45); }
+.t-dim  { color: rgba(201, 212, 227, 0.62); }
 .t-ai   { color: #bf9bff; }
 
 /* Frosted glass card wrapping the headline so it stays readable over the terminals */
@@ -130,7 +130,7 @@ h2 {
 .hero__hint {
   margin: 24px 0 0;
   font-size: 0.9rem !important;
-  color: rgba(245, 245, 247, 0.55);
+  color: rgba(245, 245, 247, 0.72);
 }
 
 /* ---------- The glass square (follows the cursor) ---------- */
@@ -279,4 +279,13 @@ h2 {
   height: auto;
   border-radius: 16px;
   border: 1px solid var(--border);
+}
+
+/* Phone on its side: keep the download button in the first screen. */
+@media (max-height: 500px) {
+  .hero { padding: 16px; }
+  .hero__content { padding: 20px 28px; }
+  .hero h1 { font-size: 1.5rem; margin-bottom: 8px; }
+  .hero p { margin: 12px auto; font-size: 1rem; }
+  .hero__hint { margin: 10px 0 0; }
 }

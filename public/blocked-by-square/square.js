@@ -170,12 +170,7 @@
 
   var HALF = 100; // half the 200px square
 
-  var phrases = [
-    ["don't touch 🚫", "only look 👀"],
-    ["agents working 🤖", "hands off ✋"],
-    ["back in 5 ⏳", "look, don't touch 👀"],
-    ["do not disturb 🔒", "it's still running ▶️"],
-  ];
+  var phrases = JSON.parse(square.dataset.phrases); // in the language of the page
   var idx = 0;
   setInterval(function () {
     idx = (idx + 1) % phrases.length;

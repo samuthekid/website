@@ -12,3 +12,8 @@ samu.code-workspace
 *.p8
 *.key
 pii-review.*
+
+# Astro
+node_modules
+dist
+.astro

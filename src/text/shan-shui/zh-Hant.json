@@ -1,0 +1,101 @@
+{
+  "title": "Shan Shui Animated Wallpaper：Mac 桌面上流動的水墨山水",
+  "description": "一幅沒有盡頭的水墨山水，在 Mac 桌面上緩緩流過。每次都是新的山巒。小巧、安靜、輕量。",
+  "tagline": "為你的桌面帶來流動的水墨山水。",
+  "store": [
+    "下載請前往",
+    "Mac App Store"
+  ],
+  "requires": "需要 macOS 26 或以上版本。App 的選單為英文。",
+  "github": "在 GitHub 上查看",
+  "what": {
+    "title": "這是什麼",
+    "text": "山巒、雲霧、流水、樹木和小屋以水墨畫的筆觸，在桌面背景上緩緩流過。畫面隨機繪製，你不會兩次看到同樣的景色。",
+    "alt": "暖色紙上的水墨山巒與松樹"
+  },
+  "yours": {
+    "title": "隨你調整",
+    "points": [
+      "<strong>緩慢而寧靜。</strong>用「Speed」滑桿調慢或調快。",
+      "<strong>密度由你決定。</strong>讓畫中的景物更少或更多。",
+      "<strong>輸出畫面。</strong>將目前畫面儲存為 PNG。",
+      "<strong>暫停。</strong>定住畫面並停止所有運算，隨時可以繼續。",
+      "<strong>登入時打開。</strong>「Open at Login」預設為關閉，由你決定是否開啟。"
+    ],
+    "alt": "App 的英文選單：Pause、Speed、Density、Export Current Frame、Show on Lock Screen、More 和 Quit"
+  },
+  "quiet": {
+    "title": "安靜地待在 Mac 上",
+    "points": [
+      "<strong>支援每部顯示器。</strong>在所有已連接的螢幕上顯示。",
+      "<strong>輕量。</strong>原生 App，使用的 CPU 和記憶體極少。",
+      "<strong>保護隱私。</strong>不收集資料、不連網、沒有廣告、沒有購買項目。"
+    ],
+    "text": "App 位於選單列，Dock 中沒有常駐圖像，也沒有需要管理的視窗。山水顯示在圖像後方。只有當你使用「Apply App Background」或<a href=\"#lock-screen\">「Show on Lock Screen」</a>時，它才會更改桌面圖片，而且一定會先詢問你。結束 App 後，你會重新看到自己的桌面圖片。",
+    "alt": "靜水邊的寧靜山丘，留白開闊"
+  },
+  "lock": {
+    "title": "鎖定畫面",
+    "text": "山水也可以顯示在鎖定畫面上。需要 App 1.1.0 或以上版本，以及 macOS 26 或以上版本。"
+  },
+  "still": {
+    "title": "靜態畫面",
+    "text": "App 內建的功能。鎖定 Mac 時，你會看到山水的靜態畫面。",
+    "steps": [
+      "在「山水」選單中開啟 <strong>Show on Lock Screen</strong>。App 會先詢問你，然後將背景圖片換成一張素色紙紋圖片。",
+      "在「系統設定」&gt;「背景圖片」中，開啟<strong>在所有空間上顯示</strong>。",
+      "鎖定 Mac。"
+    ],
+    "back": "若要還原，請關閉此選項，然後在「系統設定」中選擇原來的背景圖片。"
+  },
+  "moving": {
+    "title": "流動的山水",
+    "text": "需要 <strong>Shan Shui Lock Screen</strong>，一款免費的選用外掛模組。它是一個獨立的 App，由於 macOS 沒有提供相關的公開 API，因此不在 App Store 上架。需要配備 Apple 晶片的 Mac 和 macOS 26 或以上版本。",
+    "version": "<strong>外掛模組需要 App 1.1.0 或以上版本。</strong>無法搭配更早的版本使用。",
+    "steps": [
+      "<a href=\"{plugin}\">下載外掛模組</a>，移到「應用程式」並打開一次。",
+      "在「山水」選單中開啟 <strong>Show on Lock Screen</strong>。如果 App 詢問是否更換背景圖片，請按一下 <strong>Turn On</strong>。讓 App 保持開啟。",
+      "在「系統設定」&gt;「背景圖片」中選擇 <strong>Shan Shui Lock Screen</strong>，並開啟<strong>在所有空間上顯示</strong>。",
+      "鎖定 Mac。"
+    ],
+    "uninstall": "若要解除安裝，請先選擇其他背景圖片，再將外掛模組移到垃圾桶。macOS 更新後外掛模組可能會失效，但 App 仍可照常使用。"
+  },
+  "credit": {
+    "title": "致謝",
+    "text": "沒有 Lingdong Huang 的出色作品，就沒有這個專案。你可以查看<a href=\"https://github.com/LingDong-/shan-shui-inf\">原始程式碼儲存庫</a>。",
+    "alt": "水墨山巒聳立在樓閣與靜水之上"
+  },
+  "faq": {
+    "title": "常見問題",
+    "items": [
+      [
+        "Shan Shui Animated Wallpaper 是什麼？",
+        "Shan Shui Animated Wallpaper 是一款免費的 Mac App，在桌面圖像後方顯示一幅沒有盡頭的水墨山水。山巒、雲霧、流水和樹木緩緩流過。畫面隨機繪製，你不會兩次看到同樣的景色。"
+      ],
+      [
+        "「山水」是什麼意思？",
+        "山水（shan shui）指山與水，是中國傳統繪畫的一種，用毛筆和水墨描繪自然風景。這款動態背景圖片採用的正是這種畫風。"
+      ],
+      [
+        "Shan Shui Animated Wallpaper 免費嗎？",
+        "免費。Shan Shui Animated Wallpaper 可在 Mac App Store 免費下載，沒有廣告，沒有 App 內購買，也不需要帳號。原始碼在 GitHub 上公開。"
+      ],
+      [
+        "Mac 的鎖定畫面可以顯示動態風景嗎？",
+        "可以。Shan Shui Animated Wallpaper 1.1.0 或以上版本會在鎖定畫面上顯示山水的靜態畫面。若要顯示流動的山水，請加入免費外掛模組 Shan Shui Lock Screen，該外掛模組需要配備 Apple 晶片的 Mac。"
+      ],
+      [
+        "動態背景圖片會拖慢 Mac 嗎？",
+        "Shan Shui Animated Wallpaper 是原生 App，使用的 CPU 和記憶體極少。螢幕鎖定或 Mac 睡眠時，動畫會自動停止，你也可以隨時暫停。"
+      ],
+      [
+        "Shan Shui Animated Wallpaper 會收集資料嗎？",
+        "不會。Shan Shui Animated Wallpaper 不收集任何資料，也不使用網路。你的設定只儲存在 Mac 上。"
+      ],
+      [
+        "使用 Shan Shui Animated Wallpaper 需要什麼條件？",
+        "Shan Shui Animated Wallpaper 需要 macOS 26 或以上版本。它支援所有已連接的顯示器，選單為英文。"
+      ]
+    ]
+  }
+}

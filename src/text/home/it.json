@@ -1,0 +1,11 @@
+{
+  "title": "Samuel: piccole app per Mac",
+  "description": "Ciao, sono Samuel. Non ho un sito personale, ma creo software: BlockedBySquare, Shan Shui Animated Wallpaper e Human Entertainer, per Mac.",
+  "h1": "👋 Ciao, sono Samuel.<br />Non ho un sito personale,<br />ma creo software",
+  "apps": "App",
+  "taglines": {
+    "blocked-by-square": "Blocca il Mac. Non toccare.",
+    "shan-shui": "Un paesaggio vivo a inchiostro.",
+    "human-entertainer": "Intrattieni il tuo umano."
+  }
+}

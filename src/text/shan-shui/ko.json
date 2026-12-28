@@ -1,0 +1,101 @@
+{
+  "title": "Shan Shui Animated Wallpaper: Mac 데스크탑에 흐르는 수묵 산수화",
+  "description": "끝없이 이어지는 수묵 산수화가 Mac 데스크탑 위를 천천히 흘러갑니다. 산은 매번 새롭게 그려집니다. 작고 조용하며 가벼운 앱입니다.",
+  "tagline": "데스크탑에 살아 움직이는 수묵 산수화.",
+  "store": [
+    "다운로드하기",
+    "Mac App Store"
+  ],
+  "requires": "macOS 26 이상이 필요합니다. 앱 메뉴는 영어로 표시됩니다.",
+  "github": "GitHub에서 보기",
+  "what": {
+    "title": "어떤 앱인가요?",
+    "text": "산과 안개, 물, 나무, 작은 집들이 수묵화로 그려져 데스크탑 배경 위를 천천히 흘러갑니다. 풍경은 무작위로 그려지므로 같은 장면을 두 번 볼 수 없습니다.",
+    "alt": "따뜻한 색감의 종이에 먹으로 그린, 소나무가 있는 산"
+  },
+  "yours": {
+    "title": "원하는 대로",
+    "points": [
+      "<strong>느리고 차분하게.</strong> ‘Speed’ 슬라이더로 속도를 늦추거나 높일 수 있습니다.",
+      "<strong>밀도도 마음대로.</strong> 장면의 요소를 줄이거나 늘릴 수 있습니다.",
+      "<strong>이미지로 내보내기.</strong> 현재 장면을 PNG로 저장합니다.",
+      "<strong>일시 정지.</strong> 풍경을 멈추고 모든 작업을 쉬게 합니다. 언제든 다시 시작할 수 있습니다.",
+      "<strong>로그인할 때 열기.</strong> ‘Open at Login’은 직접 켜기 전까지 꺼져 있습니다."
+    ],
+    "alt": "영어로 된 앱 메뉴: Pause, Speed, Density, Export Current Frame, Show on Lock Screen, More, Quit"
+  },
+  "quiet": {
+    "title": "Mac에서 조용하게",
+    "points": [
+      "<strong>모든 디스플레이에서.</strong> 연결된 모든 화면에 표시됩니다.",
+      "<strong>가볍게.</strong> CPU와 메모리를 아주 적게 쓰는 네이티브 앱입니다.",
+      "<strong>개인정보 보호.</strong> 데이터 수집, 네트워크 연결, 광고, 구입이 없습니다."
+    ],
+    "text": "앱은 메뉴 막대에 있습니다. Dock에 늘 떠 있는 아이콘도, 관리할 윈도우도 없습니다. 풍경은 아이콘 뒤에 표시됩니다. 데스크탑 사진은 ‘Apply App Background’나 <a href=\"#lock-screen\">‘Show on Lock Screen’</a>을 사용할 때만 바뀌며, 항상 먼저 물어봅니다. 앱을 종료하면 원래 사진이 다시 보입니다.",
+    "alt": "잔잔한 물가의 고요한 언덕과 넓은 여백"
+  },
+  "lock": {
+    "title": "잠금 화면",
+    "text": "잠금 화면에도 풍경을 표시할 수 있습니다. 앱 버전 1.1.0 이상과 macOS 26 이상이 필요합니다."
+  },
+  "still": {
+    "title": "정지 이미지",
+    "text": "앱에 포함된 기능입니다. Mac을 잠그면 풍경의 정지 이미지가 보입니다.",
+    "steps": [
+      "山水 메뉴에서 <strong>Show on Lock Screen</strong>을 켭니다. 앱이 먼저 물어본 다음 배경화면을 무늬 없는 종이 이미지로 바꿉니다.",
+      "시스템 설정 &gt; 배경화면에서 <strong>모든 Spaces에서 보기</strong>를 켭니다.",
+      "Mac을 잠급니다."
+    ],
+    "back": "되돌리려면 이 옵션을 끄고 시스템 설정에서 이전 배경화면을 선택하세요."
+  },
+  "moving": {
+    "title": "움직이는 풍경",
+    "text": "무료 선택 플러그인인 <strong>Shan Shui Lock Screen</strong>이 필요합니다. macOS에 이를 위한 공개 API가 없어 App Store에는 없는 별도의 앱입니다. Apple Silicon을 탑재한 Mac과 macOS 26 이상이 필요합니다.",
+    "version": "<strong>플러그인에는 앱 버전 1.1.0 이상이 필요합니다.</strong> 이전 버전에서는 작동하지 않습니다.",
+    "steps": [
+      "<a href=\"{plugin}\">플러그인을 다운로드</a>해 응용 프로그램으로 옮긴 다음 한 번 엽니다.",
+      "山水 메뉴에서 <strong>Show on Lock Screen</strong>을 켭니다. 앱이 배경화면을 바꿀지 물으면 <strong>Turn On</strong>을 누릅니다. 앱은 계속 열어 두세요.",
+      "시스템 설정 &gt; 배경화면에서 <strong>Shan Shui Lock Screen</strong>을 선택하고 <strong>모든 Spaces에서 보기</strong>를 켭니다.",
+      "Mac을 잠급니다."
+    ],
+    "uninstall": "제거하려면 먼저 다른 배경화면을 선택한 다음 플러그인을 휴지통으로 옮기세요. macOS 업데이트 후 플러그인이 작동하지 않을 수 있습니다. 플러그인이 없어도 앱은 계속 작동합니다."
+  },
+  "credit": {
+    "title": "크레딧",
+    "text": "이 프로젝트는 Lingdong Huang의 훌륭한 작업이 없었다면 불가능했을 것입니다. <a href=\"https://github.com/LingDong-/shan-shui-inf\">원본 저장소</a>도 확인해 보세요.",
+    "alt": "누각과 잔잔한 물 위로 솟은 수묵 산"
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "items": [
+      [
+        "Shan Shui Animated Wallpaper는 무엇인가요?",
+        "Shan Shui Animated Wallpaper는 끝없이 이어지는 수묵 산수화를 데스크탑 아이콘 뒤에 보여 주는 무료 Mac 앱입니다. 산과 안개, 물, 나무가 천천히 흘러갑니다. 풍경은 무작위로 그려지므로 같은 장면을 두 번 볼 수 없습니다."
+      ],
+      [
+        "‘산수(shan shui)’는 무슨 뜻인가요?",
+        "산수(山水, shan shui)는 중국어로 ‘산과 물’을 뜻하며, 붓과 먹으로 풍경을 그리는 중국 전통 회화 양식의 이름입니다. 이 배경화면은 그 양식을 따릅니다."
+      ],
+      [
+        "Shan Shui Animated Wallpaper는 무료인가요?",
+        "네. Shan Shui Animated Wallpaper는 Mac App Store에서 무료이며 광고, 앱 내 구입, 계정이 없습니다. 소스 코드는 GitHub에 있습니다."
+      ],
+      [
+        "Mac 잠금 화면에 움직이는 풍경을 띄울 수 있나요?",
+        "네. Shan Shui Animated Wallpaper 1.1.0 이상은 잠금 화면에 풍경의 정지 이미지를 표시합니다. 움직이는 풍경을 원하면 무료 플러그인 Shan Shui Lock Screen을 추가하세요. 플러그인에는 Apple Silicon을 탑재한 Mac이 필요합니다."
+      ],
+      [
+        "움직이는 배경화면이 Mac을 느리게 하나요?",
+        "Shan Shui Animated Wallpaper는 CPU와 메모리를 아주 적게 쓰는 네이티브 앱입니다. 화면이 잠기거나 Mac이 잠자기에 들어가면 애니메이션이 자동으로 멈추며, 언제든 일시 정지할 수 있습니다."
+      ],
+      [
+        "Shan Shui Animated Wallpaper는 데이터를 수집하나요?",
+        "아니요. Shan Shui Animated Wallpaper는 데이터를 수집하지 않고 네트워크도 사용하지 않습니다. 설정은 Mac에만 저장됩니다."
+      ],
+      [
+        "Shan Shui Animated Wallpaper를 쓰려면 무엇이 필요한가요?",
+        "Shan Shui Animated Wallpaper에는 macOS 26 이상이 필요합니다. 연결된 모든 디스플레이에서 작동하며 메뉴는 영어로 표시됩니다."
+      ]
+    ]
+  }
+}

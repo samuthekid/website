@@ -1,0 +1,101 @@
+{
+  "title": "Shan Shui Animated Wallpaper: paisagem viva em nanquim para Mac",
+  "description": "Uma paisagem chinesa a nanquim que nunca acaba e desliza devagar pela mesa do seu Mac. Montanhas novas a cada vez. Pequeno, discreto e leve.",
+  "tagline": "Uma paisagem viva em nanquim para a sua mesa.",
+  "store": [
+    "Baixar na",
+    "Mac App Store"
+  ],
+  "requires": "Requer o macOS 26 ou posterior. Os menus do app estão em inglês.",
+  "github": "Ver no GitHub",
+  "what": {
+    "title": "O que é",
+    "text": "Montanhas, névoa, água, árvores e casinhas passam devagar no fundo da mesa, desenhadas no estilo da pintura chinesa a nanquim. A cena é criada ao acaso, então você nunca vê a mesma paisagem duas vezes.",
+    "alt": "Montanha a nanquim com pinheiros, sobre papel de tom quente"
+  },
+  "yours": {
+    "title": "Do seu jeito",
+    "points": [
+      "<strong>Devagar e com calma.</strong> Use o controle “Speed” para ir mais devagar ou mais rápido.",
+      "<strong>A densidade que você quiser.</strong> Coloque menos ou mais elementos na cena.",
+      "<strong>Exportar uma imagem.</strong> Salve a vista atual como PNG.",
+      "<strong>Pausar.</strong> Congele a imagem e pare todo o processamento. Retome quando quiser.",
+      "<strong>Abrir ao iniciar a sessão.</strong> A opção “Open at Login” fica desativada até você ativá-la."
+    ],
+    "alt": "O menu do app, em inglês, com Pause, Speed, Density, Export Current Frame, Show on Lock Screen, More e Quit"
+  },
+  "quiet": {
+    "title": "Discreto no seu Mac",
+    "points": [
+      "<strong>Em todas as telas.</strong> Funciona em todas as telas conectadas.",
+      "<strong>Leve.</strong> Um app nativo que usa muito pouco processador e memória.",
+      "<strong>Privado.</strong> Sem coleta de dados, sem rede, sem anúncios e sem compras."
+    ],
+    "text": "O app fica na barra de menus, sem ícone permanente no Dock nem janelas para gerenciar. A paisagem aparece atrás dos ícones. Ele só muda a imagem da mesa se você usar “Apply App Background” ou <a href=\"#lock-screen\">“Show on Lock Screen”</a>, e sempre pergunta antes. Ao encerrar o app, você volta a ver a sua imagem.",
+    "alt": "Colinas tranquilas junto à água parada, com muito espaço vazio"
+  },
+  "lock": {
+    "title": "Tela bloqueada",
+    "text": "A paisagem também pode aparecer na tela bloqueada. Para isso, você precisa da versão 1.1.0 ou posterior do app e do macOS 26 ou posterior."
+  },
+  "still": {
+    "title": "Uma imagem parada",
+    "text": "Já vem no app. Quando você bloqueia o Mac, vê uma imagem parada da paisagem.",
+    "steps": [
+      "No menu 山水, ative <strong>Show on Lock Screen</strong>. O app pergunta antes e depois troca a imagem de fundo por uma imagem de papel liso.",
+      "Em Ajustes do Sistema &gt; Imagem de Fundo, ative <strong>Mostrar em todos os Spaces</strong>.",
+      "Bloqueie o Mac."
+    ],
+    "back": "Para voltar, desative a opção e escolha a imagem antiga em Ajustes do Sistema."
+  },
+  "moving": {
+    "title": "Uma paisagem em movimento",
+    "text": "Precisa do <strong>Shan Shui Lock Screen</strong>, um plug-in gratuito e opcional. É um app separado e não está na App Store, porque o macOS não tem uma API pública para isso. Requer um Mac com Apple silicon e o macOS 26 ou posterior.",
+    "version": "<strong>O plug-in precisa da versão 1.1.0 ou posterior do app.</strong> Não funciona com versões anteriores.",
+    "steps": [
+      "<a href=\"{plugin}\">Baixe o plug-in</a>, mova-o para Aplicativos e abra-o uma vez.",
+      "No menu 山水, ative <strong>Show on Lock Screen</strong>. Se o app pedir para trocar a imagem de fundo, clique em <strong>Turn On</strong>. Deixe o app aberto.",
+      "Em Ajustes do Sistema &gt; Imagem de Fundo, escolha <strong>Shan Shui Lock Screen</strong> e ative <strong>Mostrar em todos os Spaces</strong>.",
+      "Bloqueie o Mac."
+    ],
+    "uninstall": "Para desinstalar, escolha primeiro outra imagem de fundo e depois mova o plug-in para o Lixo. Uma atualização do macOS pode fazer o plug-in parar de funcionar. O app continua funcionando sem ele."
+  },
+  "credit": {
+    "title": "Créditos",
+    "text": "Este projeto não seria possível sem o trabalho incrível de Lingdong Huang. Você pode ver o <a href=\"https://github.com/LingDong-/shan-shui-inf\">repositório original</a>.",
+    "alt": "Montanhas a nanquim acima de um pavilhão e água parada"
+  },
+  "faq": {
+    "title": "Perguntas e respostas",
+    "items": [
+      [
+        "O que é o Shan Shui Animated Wallpaper?",
+        "O Shan Shui Animated Wallpaper é um app gratuito para Mac que mostra uma paisagem chinesa em nanquim, sem fim, atrás dos ícones da mesa. Montanhas, névoa, água e árvores passam devagar. A cena é desenhada ao acaso, então você nunca vê a mesma paisagem duas vezes."
+      ],
+      [
+        "O que significa “shan shui”?",
+        "Shan shui (山水) significa “montanha e água” em chinês. É o nome do estilo clássico chinês de pintura de paisagem com pincel e tinta, que este papel de parede segue."
+      ],
+      [
+        "O Shan Shui Animated Wallpaper é gratuito?",
+        "Sim. O Shan Shui Animated Wallpaper é gratuito na Mac App Store, sem anúncios, sem compras e sem conta. O código-fonte está no GitHub."
+      ],
+      [
+        "Posso ter uma tela bloqueada animada no Mac?",
+        "Sim. O Shan Shui Animated Wallpaper 1.1.0 ou posterior mostra uma imagem parada da paisagem na tela bloqueada. Para uma paisagem em movimento, adicione o plug-in gratuito Shan Shui Lock Screen, que requer um Mac com Apple silicon."
+      ],
+      [
+        "Um papel de parede animado deixa o Mac mais lento?",
+        "O Shan Shui Animated Wallpaper é um app nativo que usa muito pouco processador e memória. A animação para sozinha quando a tela está bloqueada ou o Mac entra em repouso, e você pode pausá-la quando quiser."
+      ],
+      [
+        "O Shan Shui Animated Wallpaper coleta dados?",
+        "Não. O Shan Shui Animated Wallpaper não coleta dados e não usa a rede. Seus ajustes ficam no Mac."
+      ],
+      [
+        "O que é preciso para usar o Shan Shui Animated Wallpaper?",
+        "O Shan Shui Animated Wallpaper requer o macOS 26 ou posterior. Funciona em todas as telas conectadas, e os menus estão em inglês."
+      ]
+    ]
+  }
+}

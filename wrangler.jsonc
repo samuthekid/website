@@ -5,9 +5,15 @@
   "observability": {
     "enabled": true
   },
-  "assets": {
-    "directory": "./public"
+  "build": {
+    "command": "npm run build"
   },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  // No copy of the site at workers.dev
+  "workers_dev": false,
   "compatibility_flags": [
     "nodejs_compat"
   ]

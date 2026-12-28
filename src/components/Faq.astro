@@ -1,0 +1,9 @@
+---
+// The questions and answers of an app page. The look is in shared.css, or in the CSS of a page with its own design.
+interface Props { title: string; items: string[][] }
+const { title, items } = Astro.props;
+---
+<section class="faq">
+  <h2>{title}</h2>
+  <div class="faq-list">{items.map(([question, answer]) => <div><h3>{question}</h3><p>{answer}</p></div>)}</div>
+</section>

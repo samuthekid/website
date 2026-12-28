@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare: bloqueie o teclado e o rato do Mac",
+  "description": "Afaste-se. Deixe os agentes trabalhar. Um quadrado de vidro bloqueia o teclado e o rato do Mac: as pessoas podem ver, mas não mexer.",
+  "h1": "Afaste-se.<br />Deixe os agentes trabalhar.",
+  "sub": "Bloqueie todas as teclas e cliques do Mac: ver sim, mexer não.",
+  "store": [
+    "Descarregar para",
+    "macOS"
+  ],
+  "hint": "vê o quadrado de vidro? é esse o bloqueio",
+  "phrases": [
+    [
+      "não mexer 🚫",
+      "só ver 👀"
+    ],
+    [
+      "agentes a trabalhar 🤖",
+      "mãos quietas ✋"
+    ],
+    [
+      "volto em 5 min ⏳",
+      "ver sim, mexer não 👀"
+    ],
+    [
+      "não incomodar 🔒",
+      "ainda está a correr ▶️"
+    ]
+  ],
+  "why": {
+    "title": "Porquê?",
+    "text": "Porque é no momento em que se afasta que alguém mexe.",
+    "cards": [
+      [
+        "Pausa para café",
+        "Os agentes estão a meio de uma tarefa. Bloqueie, vá buscar outro café e volte com o trabalho feito."
+      ],
+      [
+        "O gato",
+        "Ele passeia pelos teclados. Agora passeia por um quadrado de vidro."
+      ],
+      [
+        "Mãos pequeninas",
+        "O bebé quer “ajudar”. Deixe-o carregar em tudo, sem consequências."
+      ],
+      [
+        "O colega prestável",
+        "Trave aquele colega que quer “só corrigir uma coisa” no seu Mac."
+      ],
+      [
+        "Ida à casa de banho",
+        "Deixe um processo longo a correr sem que o ecrã bloqueado esconda o resultado."
+      ],
+      [
+        "Partilha de ecrã",
+        "Mostre logs e agentes em direto sem que ninguém, nem mesmo você, carregue numa tecla por engano."
+      ],
+      [
+        "Secretária partilhada",
+        "Marque o Mac como “em uso, não mexer” enquanto está numa reunião ali ao lado."
+      ],
+      [
+        "Pequena vingança",
+        "Empreste o portátil àquele amigo que lhe troca os ícones de sítio. Boa sorte."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Como funciona",
+    "text": "Três teclas. Nenhuma janela no caminho.",
+    "steps": [
+      [
+        "Use o atalho",
+        "Prima <kbd>⌘⇧L</kbd> em qualquer app ou clique em <strong>Lock Now</strong> na barra de menus."
+      ],
+      [
+        "Tudo bloqueado",
+        "Todas as teclas e cliques são travados em todo o sistema. O trabalho continua a correr, bem visível por trás do vidro."
+      ],
+      [
+        "Prima <kbd>ESC</kbd> para sair",
+        "Por predefinição (Max), o Mac fica bloqueado assim que sai. Mude para Low para só desbloquear."
+      ]
+    ],
+    "alt": "O quadrado de vidro sobre a secretária de um Mac, com o cursor lá dentro e o texto em inglês: don’t touch, only look."
+  },
+  "features": {
+    "title": "Feito para quem deixa o teclado sozinho",
+    "text": "Uma pequena app na barra de menus. Sem ícone na Dock, sem tralha.",
+    "cards": [
+      [
+        "Dois modos de segurança",
+        "O Max (predefinido) bloqueia o Mac no instante em que prime ESC: não passa nada. O Low só trava o teclado e o rato."
+      ],
+      [
+        "Todos os ecrãs",
+        "O bloqueio cobre todos os monitores ao mesmo tempo. O quadrado segue o cursor entre eles."
+      ],
+      [
+        "As suas palavras",
+        "Personalize as duas linhas de texto, as cores, o tamanho e a opacidade, no modo claro e no escuro."
+      ],
+      [
+        "O seu atalho",
+        "Escolha qualquer atalho global para bloquear. O predefinido é ⌘⇧L e muda-se em segundos."
+      ],
+      [
+        "A API oficial de vidro da Apple",
+        "Usa o efeito de vidro nativo da Apple: o quadrado parece fazer parte do macOS porque é feito do mesmo material. Liquid Glass verdadeiro no macOS 26 ou posterior. As versões anteriores têm um efeito parecido."
+      ],
+      [
+        "Abrir ao iniciar sessão",
+        "Abre em silêncio com o Mac e espera na barra de menus até precisar dela."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Perguntas e respostas",
+    "items": [
+      [
+        "O que é o BlockedBySquare?",
+        "O BlockedBySquare é uma app gratuita para a barra de menus do Mac que bloqueia o teclado e o rato. O trabalho continua a correr e fica visível no ecrã."
+      ],
+      [
+        "Qual é a diferença entre o BlockedBySquare e o ecrã bloqueado do Mac?",
+        "O ecrã bloqueado esconde o trabalho. O BlockedBySquare mantém-no à vista e bloqueia só o teclado e o rato."
+      ],
+      [
+        "Como bloqueio o teclado e o rato do Mac?",
+        "Com o BlockedBySquare, prima ⌘⇧L ou escolha Lock Now na barra de menus. Prima ESC para sair. No modo Max, ESC também bloqueia o Mac. No modo Low, só desbloqueia."
+      ],
+      [
+        "Porque precisa o BlockedBySquare de acesso à Acessibilidade?",
+        "O macOS pede-o a todas as apps que bloqueiam o teclado e o rato. Nenhuma tecla é registada, guardada ou enviada."
+      ],
+      [
+        "O que é preciso para usar o BlockedBySquare?",
+        "O BlockedBySquare precisa do macOS 13 ou posterior e de um Mac com Apple silicon. A app está assinada, foi autenticada pela Apple e está em inglês."
+      ]
+    ]
+  },
+  "end": {
+    "title": "Não mexam no meu Mac.",
+    "text": "Gratuita. Autenticada pela Apple. macOS 13 ou posterior, com Apple silicon."
+  }
+}

@@ -1,0 +1,99 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Faq from '../../../components/Faq.astro';
+import StoreButton from '../../../components/StoreButton.astro';
+import FooterLinks from '../../../components/FooterLinks.astro';
+import { SITE, pathsOf, text } from '../../../i18n';
+import demo from '../../../assets/blocked-by-square/demo.jpg';
+export const getStaticPaths = () => pathsOf('blocked-by-square');
+const { locale } = Astro.props;
+const t = text('blocked-by-square', locale);
+const REPO = 'https://github.com/samuthekid/blocked_by_square';
+const download = `${REPO}/releases/latest`;
+const WHY = ['☕', '🐈', '👶', '🧑‍💻', '🚽', '🎥', '🏢', '😈'];
+const FEATURES = ['🛡️', '🖥️', '✍️', '⌨️', '🪟', '🚀'];
+---
+<Base page="blocked-by-square" locale={locale} title={t.title} description={t.description} icon="/blocked-by-square/logo.png"
+  jsonLd={{
+    '@type': 'SoftwareApplication', name: 'BlockedBySquare', description: t.description,
+    applicationCategory: 'UtilitiesApplication', operatingSystem: 'macOS 13', downloadUrl: download, sameAs: REPO,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  }}>
+  <link slot="head" rel="stylesheet" href="/blocked-by-square/style.css" />
+
+  <header class="hero" id="hero">
+    <!-- terminals are generated + randomly placed by square.js -->
+    <div class="terminal-wall" id="wall" aria-hidden="true"></div>
+
+    <!-- the glass square that follows the cursor -->
+    <div class="glass-square" id="square" aria-hidden="true" data-phrases={JSON.stringify(t.phrases)}>
+      <div class="glass-square__text" id="sq-top">{t.phrases[0][0]}</div>
+      <div class="glass-square__text" id="sq-bottom">{t.phrases[0][1]}</div>
+    </div>
+
+    <div class="hero__content">
+      <h1 set:html={t.h1} />
+      <p>{t.sub}</p>
+      <div class="store-buttons"><StoreButton href={download} note={t.store[0]} cta={t.store[1]} /></div>
+      <p class="hero__hint">{t.hint}</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="why">
+      <h2>{t.why.title}</h2>
+      <p class="section-sub">{t.why.text}</p>
+      <div class="why-track">
+        <div class="why-row" id="why-row">
+          {t.why.cards.map(([title, body], i) => (
+            <div class="why-card card"><span class="emoji" aria-hidden="true">{WHY[i]}</span>
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="how">
+      <h2>{t.how.title}</h2>
+      <p class="section-sub">{t.how.text}</p>
+      <div class="steps">
+        {t.how.steps.map(([title, body], i) => (
+          <div class="step">
+            <span class="step__num">{i + 1}</span>
+            <h3 set:html={title} />
+            <p set:html={body} />
+          </div>
+        ))}
+      </div>
+      <figure class="demo"><Picture src={demo} alt={t.how.alt} formats={['avif', 'webp']} widths={[480, 800]} sizes="(max-width: 528px) calc(100vw - 48px), 480px" /></figure>
+    </section>
+
+    <section class="features">
+      <h2>{t.features.title}</h2>
+      <p class="section-sub">{t.features.text}</p>
+      <div class="feature-grid">
+        {t.features.cards.map(([title, body], i) => (
+          <div class="feature card">
+            <span class="emoji" aria-hidden="true">{FEATURES[i]}</span>
+            <h3>{title}</h3>
+            <p>{body}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <Faq {...t.faq} />
+
+    <section class="cta">
+      <h2>{t.end.title}</h2>
+      <p class="section-sub">{t.end.text}</p>
+      <div class="store-buttons"><StoreButton href={download} note={t.store[0]} cta={t.store[1]} /></div>
+    </section>
+  </main>
+
+  <script is:inline src="/blocked-by-square/square.js"></script>
+  <Fragment slot="footer"><FooterLinks page="blocked-by-square" locale={locale} repo={REPO} /></Fragment>
+</Base>

@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { pathsOf, text, url } from '../../i18n';
+export const getStaticPaths = () => pathsOf('home');
+const { locale } = Astro.props;
+const t = text('home', locale);
+// MuteMi is in unpublished/ until the App Store release.
+const apps = [
+  { page: 'blocked-by-square', name: 'BlockedBySquare', logo: '/blocked-by-square/logo.png' },
+  { page: 'shan-shui', name: 'Shan Shui Animated Wallpaper', logo: '/shan-shui/logo.png' },
+  { page: 'human-entertainer', name: 'Human Entertainer', logo: '/human-entertainer/logo.svg' },
+];
+---
+<Base page="home" locale={locale} title={t.title} description={t.description} icon="/favicon.png"
+  jsonLd={{ '@type': 'WebSite', name: 'samuapps.dev', description: t.description }}>
+  <link slot="head" rel="stylesheet" href="/home.css" />
+  <main>
+    <section class="intro">
+      <h1 set:html={t.h1} />
+    </section>
+
+    <section class="apps">
+      <h2 class="apps-label">{t.apps}</h2>
+      {apps.map((app) => (
+        <a class="app-card" href={url(app.page, locale)}>
+          <img src={app.logo} alt="" width="64" height="64" />
+          <span>
+            <span class="app-card__name">{app.name}</span><br />
+            <span class="app-card__tagline">{t.taglines[app.page]}</span>
+          </span>
+        </a>
+      ))}
+    </section>
+  </main>
+  <Fragment slot="footer">© 2026 Samuel<span class="dot">·</span><a href="/llms.txt" hreflang="en">llms.txt</a></Fragment>
+</Base>

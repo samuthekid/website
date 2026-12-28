@@ -4,11 +4,21 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 48px;
-  padding: 48px 24px;
+  padding: 72px 24px 0;
   background: var(--bg-soft);
 }
+main {
+  flex: 1;
+  width: 100%;
+  padding: 0 0 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+footer { border: 0; }
+footer a { display: inline-block; padding: 8px 4px; }
 
 .intro {
   max-width: 540px;
@@ -69,3 +79,9 @@ body {
 .app-card img[src$=".svg"] { padding: 6px; }
 .app-card__name { font-size: 1.25rem; font-weight: 600; }
 .app-card__tagline { font-size: 0.95rem; color: var(--text-soft); }
+@media (max-width: 420px) {
+  .app-card { gap: 10px; padding: 14px 10px 14px 8px; }
+  .app-card img { width: 52px; height: 52px; }
+  .app-card__name { font-size: 1.1rem; }
+  .app-card__tagline { font-size: clamp(0.62rem, 3.2vw, 0.9rem); }
+}

@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare : bloquez le clavier et la souris du Mac",
+  "description": "Éloignez-vous. Laissez travailler les agents. Un carré de verre bloque le clavier et la souris du Mac : on regarde, on ne touche pas.",
+  "h1": "Éloignez-vous.<br />Laissez travailler les agents.",
+  "sub": "Bloquez toutes les touches et tous les clics de votre Mac : on regarde, on ne touche pas.",
+  "store": [
+    "Télécharger pour",
+    "macOS"
+  ],
+  "hint": "vous voyez le carré de verre ? c’est lui, le verrou",
+  "phrases": [
+    [
+      "pas touche 🚫",
+      "juste regarder 👀"
+    ],
+    [
+      "agents au travail 🤖",
+      "bas les pattes ✋"
+    ],
+    [
+      "retour dans 5 min ⏳",
+      "regardez sans toucher 👀"
+    ],
+    [
+      "ne pas déranger 🔒",
+      "ça tourne encore ▶️"
+    ]
+  ],
+  "why": {
+    "title": "Pourquoi ?",
+    "text": "Parce que c’est toujours quand vous vous éloignez que quelqu’un touche à tout.",
+    "cards": [
+      [
+        "Pause café",
+        "Vos agents sont en pleine tâche. Verrouillez, resservez-vous un café, et retrouvez le travail terminé."
+      ],
+      [
+        "Le chat",
+        "Il marche sur les claviers. Maintenant, il marche sur un carré de verre."
+      ],
+      [
+        "Petites mains",
+        "Le petit veut « aider ». Laissez-le appuyer partout, sans conséquence."
+      ],
+      [
+        "Le collègue serviable",
+        "Arrêtez ce collègue qui veut « juste corriger un truc » sur votre Mac."
+      ],
+      [
+        "Pause toilettes",
+        "Laissez tourner une longue tâche sans que l’écran verrouillé cache le résultat."
+      ],
+      [
+        "Partage d’écran",
+        "Montrez des logs et des agents en direct sans que personne, pas même vous, n’appuie sur une touche par erreur."
+      ],
+      [
+        "Bureau partagé",
+        "Marquez votre Mac « occupé, ne pas toucher » pendant une réunion à côté."
+      ],
+      [
+        "Petite vengeance",
+        "Prêtez votre portable à l’ami qui déplace vos icônes. Bonne chance."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Comment ça marche",
+    "text": "Trois touches. Aucune fenêtre en travers.",
+    "steps": [
+      [
+        "Utilisez le raccourci",
+        "Appuyez sur <kbd>⌘⇧L</kbd> dans n’importe quelle app ou cliquez sur <strong>Lock Now</strong> dans la barre des menus."
+      ],
+      [
+        "Tout est bloqué",
+        "Toutes les touches et tous les clics sont bloqués dans tout le système. Votre travail continue, bien visible derrière le verre."
+      ],
+      [
+        "Appuyez sur <kbd>ESC</kbd> pour sortir",
+        "Par défaut (Max), le Mac se verrouille dès que vous sortez. Passez à Low pour simplement débloquer."
+      ]
+    ],
+    "alt": "Le carré de verre sur le bureau d’un Mac, avec le curseur à l’intérieur et le texte en anglais : don’t touch, only look."
+  },
+  "features": {
+    "title": "Pour ceux qui laissent leur clavier sans surveillance",
+    "text": "Une petite app dans la barre des menus. Pas d’icône dans le Dock, pas d’encombrement.",
+    "cards": [
+      [
+        "Deux modes de sécurité",
+        "Max (par défaut) verrouille le Mac dès que vous appuyez sur ESC : rien ne passe. Low bloque seulement le clavier et la souris."
+      ],
+      [
+        "Tous les écrans",
+        "Le blocage couvre tous vos écrans à la fois. Le carré suit le curseur de l’un à l’autre."
+      ],
+      [
+        "Vos mots",
+        "Personnalisez les deux lignes de texte, leurs couleurs, leur taille et leur opacité, en mode clair et sombre."
+      ],
+      [
+        "Votre raccourci",
+        "Choisissez n’importe quel raccourci global. Par défaut, c’est ⌘⇧L, et il se change en quelques secondes."
+      ],
+      [
+        "L’API de verre officielle d’Apple",
+        "L’app utilise l’effet de verre natif d’Apple : le carré semble faire partie de macOS parce qu’il est fait de la même matière. Vrai Liquid Glass sur macOS 26 ou version ultérieure. Les versions précédentes ont un effet similaire."
+      ],
+      [
+        "Ouverture avec la session",
+        "L’app s’ouvre discrètement avec votre Mac et attend dans la barre des menus."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Questions et réponses",
+    "items": [
+      [
+        "Qu’est-ce que BlockedBySquare ?",
+        "BlockedBySquare est une app gratuite pour la barre des menus du Mac qui bloque le clavier et la souris. Votre travail continue et reste visible à l’écran."
+      ],
+      [
+        "Quelle différence entre BlockedBySquare et l’écran verrouillé du Mac ?",
+        "L’écran verrouillé cache votre travail. BlockedBySquare le laisse visible et ne bloque que le clavier et la souris."
+      ],
+      [
+        "Comment bloquer le clavier et la souris d’un Mac ?",
+        "Avec BlockedBySquare, appuyez sur ⌘⇧L ou choisissez Lock Now dans la barre des menus. Appuyez sur ESC pour sortir. En mode Max, ESC verrouille aussi le Mac. En mode Low, il débloque seulement."
+      ],
+      [
+        "Pourquoi BlockedBySquare demande-t-elle l’accès à l’Accessibilité ?",
+        "macOS le demande à toutes les apps qui bloquent le clavier et la souris. Aucune touche n’est enregistrée, conservée ou envoyée."
+      ],
+      [
+        "Que faut-il pour utiliser BlockedBySquare ?",
+        "BlockedBySquare nécessite macOS 13 ou version ultérieure et un Mac avec puce Apple. L’app est signée, notariée par Apple et en anglais."
+      ]
+    ]
+  },
+  "end": {
+    "title": "Pas touche à mon Mac.",
+    "text": "Gratuite. Notariée par Apple. macOS 13 ou version ultérieure, avec puce Apple."
+  }
+}

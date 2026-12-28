@@ -1,0 +1,21 @@
+# samuapps.dev
+
+> Small, free Mac apps by Samuel. No accounts, no ads and no analytics.
+
+## Facts for all apps
+
+- Price: free
+- Platform: Mac only
+- The pages are in English, Portuguese (Portugal and Brazil), Spanish, French, German, Italian, Japanese, Korean and Chinese (Simplified and Traditional)
+
+## Apps
+
+- [BlockedBySquare](https://samuapps.dev/blocked-by-square/): menu bar app that blocks all keyboard and mouse input on a Mac while the work on the screen keeps running and stays visible. Lock with ⌘⇧L, release with ESC. In Max mode (the default) ESC also locks the Mac, in Low mode it only unblocks. Needs macOS 13 or later and Apple silicon. Source and download: https://github.com/samuthekid/blocked_by_square
+- [Human Entertainer](https://samuapps.dev/human-entertainer/): nine small menu bar games to play while Claude Code, Codex or OpenCode 2 works. The game pauses and hides when an agent stops. Needs macOS 14 or later. All the facts: https://samuapps.dev/human-entertainer/llms.txt
+- [Shan Shui Animated Wallpaper](https://samuapps.dev/shan-shui/): an endless Chinese ink landscape that drifts slowly behind the desktop icons. Needs macOS 26 or later. On the Mac App Store. Source: https://github.com/samuthekid/shan-shui-animated-wallpaper
+
+## Privacy policies
+
+- [BlockedBySquare](https://samuapps.dev/blocked-by-square/privacy)
+- [Human Entertainer](https://samuapps.dev/human-entertainer/privacy)
+- [Shan Shui Animated Wallpaper](https://samuapps.dev/shan-shui/privacy)

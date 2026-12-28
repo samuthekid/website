@@ -1,0 +1,41 @@
+---
+// Offers the page in the language of the device. It never redirects: Google asks sites not to.
+// It stays away after the visitor picks a language or closes it.
+import { localesOf, text, url, type Locale } from '../i18n';
+interface Props { page: string; locale: Locale }
+const { page, locale } = Astro.props;
+const pages = localesOf(page).map((l) => ({ lang: l, href: url(page, l), text: text('common', l).suggest, close: text('common', l).close }));
+---
+<template id="lang-hint"><aside class="lang-hint"><a></a><button type="button">×</button></aside></template>
+<script is:inline define:vars={{ pages, locale }}>
+  try {
+    const same = (a, b) => {
+      a = new Intl.Locale(a).maximize(); b = new Intl.Locale(b).maximize();
+      return a.language == b.language && (a.language != 'zh' || a.script == b.script)
+        && (a.language != 'pt' || (a.region == 'BR') == (b.region == 'BR'));
+    };
+    const want = localStorage.getItem('lang') ? null
+      : navigator.languages.map((n) => pages.find((p) => same(p.lang, n))).find(Boolean);
+    if (want && want.lang != locale) {
+      const hint = document.getElementById('lang-hint').content.firstElementChild;
+      const [link, close] = hint.children;
+      hint.lang = link.hreflang = link.dataset.lang = want.lang;
+      link.href = want.href;
+      link.textContent = want.text;
+      hint.ariaLabel = want.text;
+      close.ariaLabel = want.close;
+      close.onclick = () => { hint.remove(); try { localStorage.setItem('lang', locale); } catch {} };
+      document.body.append(hint);
+    }
+  } catch {}
+</script>
+
+<style>
+  .lang-hint {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 7;
+    display: flex; width: max-content; max-width: calc(100vw - 24px); font-size: 1rem; line-height: 1.3;
+    background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow);
+  }
+  a { padding: 14px 4px 14px 18px; color: inherit; font-weight: 600; }
+  button { width: 48px; border: 0; background: none; color: inherit; font: inherit; font-size: 1.4rem; cursor: pointer; }
+</style>

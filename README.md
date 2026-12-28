@@ -1,16 +1,36 @@
 # Samuel — website
 
-Plain static site (no build step), hosted at **[samuapps.dev](https://samuapps.dev/)**.
-Everything public lives in `public/`. Cloudflare Workers serves only that folder (`wrangler.jsonc`).
+Static site made with [Astro](https://astro.build/), hosted at **[samuapps.dev](https://samuapps.dev/)**.
+A push to `main` starts the deploy: Cloudflare Workers builds the site and serves `dist/` (`wrangler.jsonc`).
 
-- `public/index.html` — homepage (intro + links to the apps)
-- `public/mutemi-app/` — **MuteMi** marketing page + privacy policy
-- `public/blocked-by-square/` — **BlockedBySquare** marketing page + privacy policy
-- `public/shan-shui/` — **Shan Shui Animated Wallpaper** page + privacy policy
-- `public/human-entertainer/` — **Human Entertainer** page + privacy policy (edit the HTML here; images and fonts are embedded in it)
+- `src/pages/[...lang]/` — the pages: home, BlockedBySquare, Shan Shui and Human Entertainer
+- `src/text/<page>/<language>.json` — all the texts, one file for each language
+- `src/i18n.ts` — the list of languages and the page addresses
+- `src/layouts/`, `src/components/` — the parts that all pages share
+- `src/assets/` — pictures that the build makes smaller
+- `public/` — files copied as they are: styles, scripts, logos, privacy policies (English only), `robots.txt`, `llms.txt`
 - `sources/human-entertainer/` — original images and fonts of that page (not published)
+- `sources/share/` — the design of the pictures of shared links; `render.sh` makes the `share.jpg` files in `public/`
+- `unpublished/mutemi-app/` — the MuteMi page, out of the site for now
+- `sitemap.mjs`, `lastmod.json` — the sitemap, with the date of the last text change of each page (commit `lastmod.json`)
+- `check.mjs` — the rules in `CLAUDE.md`, checked at the end of each build
 
-Local preview: `python3 -m http.server -d public 8123`
+The rules for all pages are in [`CLAUDE.md`](CLAUDE.md). Read them before you change or add a page.
+
+## Commands
+
+```sh
+npm install
+npm run dev      # local preview
+npm run build    # build, sitemap and check
+npm run indexnow # after a deploy: tell Bing which pages changed
+```
+
+## Texts and languages
+
+To change a text, edit the JSON files. All the files of a page need the same keys, tags and `{placeholders}` as `en.json`. If not, the build stops.
+A page exists in a language when its JSON file exists. The language menu, `hreflang` links and sitemap follow it.
+To add a language, add it to `LOCALES` in `src/i18n.ts` and add its files in `src/text/`.
 
 ## License
 

@@ -1,0 +1,47 @@
+---
+// The language links. In the header they are inside a native <details> menu.
+import { LOCALES, localesOf, url, text, type Locale } from '../i18n';
+interface Props { page: string; locale: Locale; menu?: boolean }
+const { page, locale, menu } = Astro.props;
+const label = text('common', locale).language;
+const links = localesOf(page).map((l) => ({ l, href: url(page, l), name: LOCALES[l].label }));
+---
+{menu ? (
+  <nav class="langs-menu" aria-label={label}>
+    <details>
+      <summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.500c6 5.500 6 13.500 0 19M12 2.500c-6 5.500-6 13.500 0 19"/></svg><span class="name">{LOCALES[locale].label}</span><span class="code" aria-hidden="true">{locale}</span></summary>
+      <ul>{links.map(({ l, href, name }) => <li><a href={href} hreflang={l} lang={l} data-lang={l} aria-current={l === locale ? 'page' : undefined}>{name}</a></li>)}</ul>
+    </details>
+  </nav>
+) : (
+  <div class="langs">
+    {links.map(({ l, href, name }) => <a href={href} hreflang={l} lang={l} data-lang={l} aria-current={l === locale ? 'page' : undefined}>{name}</a>)}
+  </div>
+)}
+
+<style>
+  .langs-menu { position: absolute; top: 12px; right: 12px; z-index: 6; font-size: 0.9rem; line-height: 1.4; }
+  summary {
+    display: flex; align-items: center; gap: 8px; min-height: 44px;
+    padding: 0 14px; border-radius: 12px;
+    background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    cursor: pointer; list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  ul {
+    position: absolute; right: 0; margin: 6px 0 0; padding: 6px; list-style: none;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow);
+    white-space: nowrap; max-height: calc(100vh - 80px); overflow-y: auto;
+  }
+  .langs-menu a { display: block; padding: 9px 14px; border-radius: 8px; color: var(--text); text-decoration: none; }
+  .langs-menu a:hover { background: var(--bg-soft); }
+  [aria-current] { font-weight: 700; }
+  .code { display: none; }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; margin-top: 8px; }
+  .langs a { display: inline-block; padding: 6px 2px; }
+  /* Small screens show the language code. The full name stays for screen readers. */
+  @media (max-width: 600px) {
+    .name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .code { display: inline; }
+  }
+</style>

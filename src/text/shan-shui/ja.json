@@ -1,0 +1,101 @@
+{
+  "title": "Shan Shui Animated Wallpaper：Macのデスクトップに流れる水墨画",
+  "description": "終わりのない水墨画の風景が、Macのデスクトップをゆっくり流れます。山々は毎回新しく描かれます。小さくて静か、動作も軽いアプリです。",
+  "tagline": "デスクトップに、生きた水墨画の風景を。",
+  "store": [
+    "ダウンロードは",
+    "Mac App Store"
+  ],
+  "requires": "macOS 26以降が必要です。アプリのメニューは英語です。",
+  "github": "GitHubで見る",
+  "what": {
+    "title": "どんなアプリ？",
+    "text": "山、霧、水、木々、小さな家が、水墨画のタッチでデスクトップの背景をゆっくりと流れていきます。風景はランダムに描かれるので、同じ眺めには二度と出会えません。",
+    "alt": "温かみのある紙に墨で描かれた、松の生える山"
+  },
+  "yours": {
+    "title": "お好みに合わせて",
+    "points": [
+      "<strong>ゆったりと。</strong>「Speed」スライダで、流れる速さを調整できます。",
+      "<strong>密度も自由に。</strong>描かれるものを少なくしたり、多くしたりできます。",
+      "<strong>画像を書き出す。</strong>今の眺めをPNG画像として保存できます。",
+      "<strong>一時停止。</strong>風景を止めて、すべての処理を休ませます。いつでも再開できます。",
+      "<strong>ログイン時に開く。</strong>「Open at Login」をオンにすると、ログイン時にアプリが開きます。最初はオフです。"
+    ],
+    "alt": "英語のアプリメニュー。Pause、Speed、Density、Export Current Frame、Show on Lock Screen、More、Quitが並んでいる"
+  },
+  "quiet": {
+    "title": "じゃまをしません",
+    "points": [
+      "<strong>すべてのディスプレイに。</strong>接続しているすべての画面に表示されます。",
+      "<strong>軽い動作。</strong>CPUとメモリをほとんど使わないネイティブアプリです。",
+      "<strong>プライバシー。</strong>データ収集、通信、広告、課金は一切ありません。"
+    ],
+    "text": "アプリはメニューバーにあります。Dockに常駐するアイコンも、管理するウインドウもありません。風景はアイコンの後ろに表示されます。デスクトップの画像が変わるのは、「Apply App Background」または<a href=\"#lock-screen\">「Show on Lock Screen」</a>を使ったときだけで、必ず事前に確認します。アプリを終了すると、元のデスクトップの画像が表示されます。",
+    "alt": "静かな水辺の丘と、広い余白"
+  },
+  "lock": {
+    "title": "ロック画面",
+    "text": "ロック画面にも風景を表示できます。アプリのバージョン1.1.0以降と、macOS 26以降が必要です。"
+  },
+  "still": {
+    "title": "静止画で表示",
+    "text": "アプリに含まれる機能です。Macをロックすると、風景の静止画が表示されます。",
+    "steps": [
+      "「山水」メニューで<strong>Show on Lock Screen</strong>をオンにします。アプリが確認したあと、壁紙を無地の紙の画像に置き換えます。",
+      "「システム設定」&gt;「壁紙」で、<strong>すべての操作スペースに表示</strong>をオンにします。",
+      "Macをロックします。"
+    ],
+    "back": "元に戻すには、この項目をオフにして、「システム設定」で以前の壁紙を選んでください。"
+  },
+  "moving": {
+    "title": "動く風景を表示",
+    "text": "無料のオプションのプラグイン、<strong>Shan Shui Lock Screen</strong>が必要です。macOSにはこのための公開APIがないため、App Storeでは配布していない別のアプリです。AppleシリコンのMacと、macOS 26以降が必要です。",
+    "version": "<strong>プラグインには、アプリのバージョン1.1.0以降が必要です。</strong>それより前のバージョンでは動作しません。",
+    "steps": [
+      "<a href=\"{plugin}\">プラグインをダウンロード</a>して「アプリケーション」に移動し、一度開きます。",
+      "「山水」メニューで<strong>Show on Lock Screen</strong>をオンにします。壁紙の置き換えを確認されたら、<strong>Turn On</strong>を押します。アプリは開いたままにしてください。",
+      "「システム設定」&gt;「壁紙」で<strong>Shan Shui Lock Screen</strong>を選び、<strong>すべての操作スペースに表示</strong>をオンにします。",
+      "Macをロックします。"
+    ],
+    "uninstall": "アンインストールするには、先に別の壁紙を選んでから、プラグインをゴミ箱に入れてください。macOSのアップデートでプラグインが動かなくなることがありますが、アプリはそのまま使えます。"
+  },
+  "credit": {
+    "title": "クレジット",
+    "text": "このプロジェクトは、Lingdong Huang氏のすばらしい作品なしには実現しませんでした。<a href=\"https://github.com/LingDong-/shan-shui-inf\">元のリポジトリ</a>もご覧ください。",
+    "alt": "楼閣と静かな水面の上にそびえる、墨で描かれた山々"
+  },
+  "faq": {
+    "title": "よくある質問",
+    "items": [
+      [
+        "Shan Shui Animated Wallpaperとは？",
+        "Shan Shui Animated Wallpaperは、終わりのない水墨の山水画をデスクトップのアイコンの後ろに表示する、Mac用の無料アプリです。山、霧、水、木々がゆっくりと流れていきます。風景はランダムに描かれるので、同じ眺めは二度と現れません。"
+      ],
+      [
+        "「山水（shan shui）」とは？",
+        "山水（shan shui）は中国語で「山と水」を意味し、筆と墨で風景を描く中国の伝統的な絵画様式の名前です。この壁紙はその様式で描かれています。"
+      ],
+      [
+        "Shan Shui Animated Wallpaperは無料ですか？",
+        "はい。Shan Shui Animated WallpaperはMac App Storeで無料で入手できます。広告もアプリ内課金もなく、アカウントも不要です。ソースコードはGitHubで公開しています。"
+      ],
+      [
+        "Macのロック画面を動く風景にできますか？",
+        "できます。Shan Shui Animated Wallpaper 1.1.0以降は、ロック画面に風景の静止画を表示します。動く風景にするには、無料のプラグインShan Shui Lock Screenを追加します。プラグインにはAppleシリコン搭載のMacが必要です。"
+      ],
+      [
+        "動く壁紙でMacは重くなりますか？",
+        "Shan Shui Animated Wallpaperは、CPUとメモリをほとんど使わないネイティブアプリです。画面のロック中やMacのスリープ中はアニメーションが自動で止まり、いつでも一時停止できます。"
+      ],
+      [
+        "Shan Shui Animated Wallpaperはデータを収集しますか？",
+        "いいえ。Shan Shui Animated Wallpaperはデータを収集せず、ネットワークも使いません。設定はMacの中だけに保存されます。"
+      ],
+      [
+        "Shan Shui Animated Wallpaperに必要なものは？",
+        "Shan Shui Animated WallpaperにはmacOS 26以降が必要です。接続中のすべてのディスプレイに対応しています。メニューは英語です。"
+      ]
+    ]
+  }
+}

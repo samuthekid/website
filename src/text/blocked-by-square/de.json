@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare: Tastatur und Maus am Mac sperren",
+  "description": "Geh ruhig weg. Lass die Agenten arbeiten. Ein Quadrat aus Glas sperrt Tastatur und Maus an deinem Mac: Gucken ja, anfassen nein.",
+  "h1": "Geh ruhig weg.<br />Lass die Agenten arbeiten.",
+  "sub": "Sperre jede Taste und jeden Klick an deinem Mac: nur gucken, nicht anfassen.",
+  "store": [
+    "Laden für",
+    "macOS"
+  ],
+  "hint": "siehst du das Glasquadrat? das ist die Sperre",
+  "phrases": [
+    [
+      "nicht anfassen 🚫",
+      "nur gucken 👀"
+    ],
+    [
+      "Agenten arbeiten 🤖",
+      "Finger weg ✋"
+    ],
+    [
+      "in 5 Min. zurück ⏳",
+      "nur mit den Augen 👀"
+    ],
+    [
+      "bitte nicht stören 🔒",
+      "läuft noch ▶️"
+    ]
+  ],
+  "why": {
+    "title": "Warum?",
+    "text": "Weil immer genau dann jemand etwas anfasst, wenn du kurz weg bist.",
+    "cards": [
+      [
+        "Kaffeepause",
+        "Deine Agenten stecken mitten in der Arbeit. Sperren, nachschenken, zur fertigen Arbeit zurückkommen."
+      ],
+      [
+        "Die Katze",
+        "Sie läuft gern über Tastaturen. Jetzt läuft sie über ein Quadrat aus Glas."
+      ],
+      [
+        "Kleine Hände",
+        "Das Kind will „helfen“. Lass es ruhig auf dem Trackpad herumdrücken, es passiert nichts."
+      ],
+      [
+        "Hilfsbereite Kollegen",
+        "Stoppe alle, die an deinem Mac „nur schnell etwas fixen“ wollen."
+      ],
+      [
+        "Kurz aufs Klo",
+        "Lass einen langen Job laufen, ohne dass der Sperrbildschirm die Ausgabe verdeckt."
+      ],
+      [
+        "Bildschirmfreigabe",
+        "Zeige Logs und Agenten live, ohne dass jemand aus Versehen etwas drückt. Auch du nicht."
+      ],
+      [
+        "Geteilter Schreibtisch",
+        "Markiere deinen Mac als „besetzt, Finger weg“, während du nebenan im Meeting sitzt."
+      ],
+      [
+        "Kleine Rache",
+        "Gib deinen Laptop der Person, die immer deine Symbole umsortiert. Viel Glück."
+      ]
+    ]
+  },
+  "how": {
+    "title": "So funktioniert es",
+    "text": "Drei Tasten. Kein Fenster im Weg.",
+    "steps": [
+      [
+        "Kurzbefehl drücken",
+        "Drücke <kbd>⌘⇧L</kbd> in einer beliebigen App oder klicke in der Menüleiste auf <strong>Lock Now</strong>."
+      ],
+      [
+        "Alles gesperrt",
+        "Jede Taste und jeder Klick wird im ganzen System abgefangen. Deine Arbeit läuft weiter, gut sichtbar hinter dem Glas."
+      ],
+      [
+        "Mit <kbd>ESC</kbd> beenden",
+        "Standardmäßig (Max) sperrt sich dein Mac, sobald du beendest. Mit Low wird nur die Eingabe wieder frei."
+      ]
+    ],
+    "alt": "Das Glasquadrat über dem Schreibtisch eines Mac, mit dem Zeiger darin und dem englischen Text: don’t touch, only look."
+  },
+  "features": {
+    "title": "Für alle, die ihre Tastatur allein lassen",
+    "text": "Eine kleine App in der Menüleiste. Kein Symbol im Dock, kein Ballast.",
+    "cards": [
+      [
+        "Zwei Sicherheitsstufen",
+        "Max (Standard) sperrt den Mac in dem Moment, in dem du ESC drückst: Da kommt nichts durch. Low sperrt nur die Eingabe."
+      ],
+      [
+        "Jedes Display",
+        "Die Sperre gilt für alle Monitore gleichzeitig. Das Quadrat folgt deinem Zeiger über alle hinweg."
+      ],
+      [
+        "Deine Worte",
+        "Passe beide Textzeilen, ihre Farben, Größe und Deckkraft an, jeweils für hell und dunkel."
+      ],
+      [
+        "Dein Kurzbefehl",
+        "Wähle einen beliebigen globalen Kurzbefehl. Standard ist ⌘⇧L, und du änderst ihn in Sekunden."
+      ],
+      [
+        "Apples offizielle Glas-API",
+        "Die App nutzt Apples eigenen Glaseffekt: Das Quadrat passt zu macOS, weil es aus demselben Material ist. Echtes Liquid Glass ab macOS 26. Ältere Versionen zeigen einen ähnlichen Effekt."
+      ],
+      [
+        "Bei der Anmeldung öffnen",
+        "Startet leise mit deinem Mac und wartet in der Menüleiste, bis du sie brauchst."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Fragen und Antworten",
+    "items": [
+      [
+        "Was ist BlockedBySquare?",
+        "BlockedBySquare ist eine kostenlose App für die Menüleiste des Mac, die Tastatur und Maus sperrt. Deine Arbeit läuft weiter und bleibt auf dem Bildschirm sichtbar."
+      ],
+      [
+        "Was unterscheidet BlockedBySquare vom Sperrbildschirm des Mac?",
+        "Der Sperrbildschirm verdeckt deine Arbeit. BlockedBySquare lässt sie sichtbar und sperrt nur Tastatur und Maus."
+      ],
+      [
+        "Wie sperre ich Tastatur und Maus am Mac?",
+        "Drücke mit BlockedBySquare ⌘⇧L oder wähle Lock Now in der Menüleiste. Mit ESC beendest du die Sperre. Im Modus Max sperrt ESC auch den Mac. Im Modus Low wird nur die Eingabe wieder frei."
+      ],
+      [
+        "Warum braucht BlockedBySquare Zugriff auf die Bedienungshilfen?",
+        "macOS verlangt das von jeder App, die Tastatur und Maus sperrt. Kein Tastendruck wird aufgezeichnet, gespeichert oder gesendet."
+      ],
+      [
+        "Was braucht BlockedBySquare?",
+        "BlockedBySquare erfordert macOS 13 oder neuer und einen Mac mit Apple Chip. Die App ist signiert, von Apple beglaubigt und auf Englisch."
+      ]
+    ]
+  },
+  "end": {
+    "title": "Finger weg von meinem Mac.",
+    "text": "Kostenlos. Von Apple beglaubigt. Ab macOS 13, mit Apple Chip."
+  }
+}

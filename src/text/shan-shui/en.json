@@ -1,0 +1,101 @@
+{
+  "title": "Shan Shui Animated Wallpaper — A living ink landscape for your Mac",
+  "description": "An endless Chinese ink landscape that drifts slowly across your Mac desktop. A new mountain scene each time. Small, quiet, and light on your Mac.",
+  "tagline": "A living ink landscape for your desktop.",
+  "store": [
+    "Download on the",
+    "Mac App Store"
+  ],
+  "requires": "Requires macOS 26 or later.",
+  "github": "View on GitHub",
+  "what": {
+    "title": "What it is",
+    "text": "Mountains, mist, water, trees and small houses drift past slowly, drawn in Chinese ink style on your desktop background. The scene is made at random, so you never see the same view twice.",
+    "alt": "An ink mountain with pine trees on warm paper"
+  },
+  "yours": {
+    "title": "Make it yours",
+    "points": [
+      "<strong>Slow and calm.</strong> Use the Speed slider to go slower or faster.",
+      "<strong>Your density.</strong> Put fewer or more things in the scene.",
+      "<strong>Export a frame.</strong> Save the current view as a PNG.",
+      "<strong>Pause.</strong> Freeze the picture and stop all work, then resume.",
+      "<strong>Open at Login.</strong> Start the app when you log in. It is off until you turn it on."
+    ],
+    "alt": "The app menu with Pause, Speed, Density, Export Current Frame, Show on Lock Screen, More and Quit"
+  },
+  "quiet": {
+    "title": "Quiet on your Mac",
+    "points": [
+      "<strong>Every display.</strong> Works on all connected screens.",
+      "<strong>Light on your Mac.</strong> A native app with very low CPU and memory use.",
+      "<strong>Private.</strong> No data, no network, no ads, no purchases."
+    ],
+    "text": "It lives in the menu bar, with no permanent Dock icon and no window to manage. The landscape shows behind your icons. It changes your desktop picture only if you use Apply App Background or <a href=\"#lock-screen\">Show on Lock Screen</a>, and it asks you first. Quit the app and you see your desktop picture again.",
+    "alt": "Quiet hills by still water with plenty of open space"
+  },
+  "lock": {
+    "title": "Lock screen",
+    "text": "The landscape can also show on your lock screen. This needs version 1.1.0 or later of the app, and macOS 26 or later."
+  },
+  "still": {
+    "title": "A still picture",
+    "text": "Part of the app. When you lock your Mac, you see a still picture of the landscape.",
+    "steps": [
+      "In the 山水 menu, turn on <strong>Show on Lock Screen</strong>. The app asks you first, then replaces your wallpaper with a plain paper picture.",
+      "In System Settings &gt; Wallpaper, turn on <strong>Show on all Spaces</strong>.",
+      "Lock your Mac."
+    ],
+    "back": "To go back, turn the option off and choose your old wallpaper in System Settings."
+  },
+  "moving": {
+    "title": "A moving landscape",
+    "text": "This needs <strong>Shan Shui Lock Screen</strong>, a free and optional plug-in. It is a separate app, and it is not in the App Store because macOS has no public API for this. It needs an Apple silicon Mac and macOS 26 or later.",
+    "version": "<strong>The plug-in needs version 1.1.0 or later of the app.</strong> It does not work with older versions.",
+    "steps": [
+      "<a href=\"{plugin}\">Download the plug-in</a>, move it to Applications and open it once.",
+      "In the 山水 menu, turn on <strong>Show on Lock Screen</strong>. If the app asks to replace your wallpaper, press <strong>Turn On</strong>. Keep the app running.",
+      "In System Settings &gt; Wallpaper, choose <strong>Shan Shui Lock Screen</strong> and turn on <strong>Show on all Spaces</strong>.",
+      "Lock your Mac."
+    ],
+    "uninstall": "To uninstall, choose another wallpaper first, then move the plug-in to the Trash. A macOS update can break the plug-in. The app keeps working without it."
+  },
+  "credit": {
+    "title": "Credit",
+    "text": "This project would not be possible without the amazing work of Lingdong Huang. You can check the <a href=\"https://github.com/LingDong-/shan-shui-inf\">original repo</a>.",
+    "alt": "Ink mountains rising above a pavilion and still water"
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": [
+      [
+        "What is Shan Shui Animated Wallpaper?",
+        "Shan Shui Animated Wallpaper is a free Mac app that shows an endless Chinese ink landscape behind your desktop icons. Mountains, mist, water and trees drift past slowly. The app draws the scene at random, so you never see the same view twice."
+      ],
+      [
+        "What does “shan shui” mean?",
+        "Shan shui (山水) means “mountain and water” in Chinese. It is the name of the classic Chinese style of landscape painting with brush and ink, which this wallpaper follows."
+      ],
+      [
+        "Is Shan Shui Animated Wallpaper free?",
+        "Yes. Shan Shui Animated Wallpaper is free on the Mac App Store, with no ads, no in-app purchases and no account. The source code is on GitHub."
+      ],
+      [
+        "Can I have an animated lock screen on my Mac?",
+        "Yes. Shan Shui Animated Wallpaper 1.1.0 or later shows a still picture of the landscape on the lock screen. For a moving landscape, add the free Shan Shui Lock Screen plug-in, which needs a Mac with Apple silicon."
+      ],
+      [
+        "Does the animated wallpaper slow down my Mac?",
+        "Shan Shui Animated Wallpaper is a native app with very low CPU and memory use. The animation stops by itself when the screen is locked or the Mac sleeps, and you can pause it at any time."
+      ],
+      [
+        "Does Shan Shui Animated Wallpaper collect any data?",
+        "No. Shan Shui Animated Wallpaper collects no data and does not use the network. Your settings stay on your Mac."
+      ],
+      [
+        "What does Shan Shui Animated Wallpaper need?",
+        "Shan Shui Animated Wallpaper needs macOS 26 or later. It works on all connected displays, and its menus are in English."
+      ]
+    ]
+  }
+}

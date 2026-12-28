@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare: blocca tastiera e mouse del Mac",
+  "description": "Allontanati. Lascia lavorare gli agenti. Un quadrato di vetro blocca tastiera e mouse del Mac: si guarda, ma non si tocca.",
+  "h1": "Allontanati.<br />Lascia lavorare gli agenti.",
+  "sub": "Blocca ogni tasto e ogni clic del Mac: si guarda, ma non si tocca.",
+  "store": [
+    "Scarica per",
+    "macOS"
+  ],
+  "hint": "vedi il quadrato di vetro? è lui il blocco",
+  "phrases": [
+    [
+      "non toccare 🚫",
+      "solo guardare 👀"
+    ],
+    [
+      "agenti al lavoro 🤖",
+      "giù le mani ✋"
+    ],
+    [
+      "torno tra 5 min ⏳",
+      "guarda, ma non toccare 👀"
+    ],
+    [
+      "non disturbare 🔒",
+      "è ancora in corso ▶️"
+    ]
+  ],
+  "why": {
+    "title": "Perché?",
+    "text": "Perché appena ti allontani, qualcuno tocca qualcosa.",
+    "cards": [
+      [
+        "Pausa caffè",
+        "I tuoi agenti sono nel mezzo di un lavoro. Blocca, prendi un altro caffè e torna a cose fatte."
+      ],
+      [
+        "Il gatto",
+        "Cammina sulle tastiere. Ora cammina su un quadrato di vetro."
+      ],
+      [
+        "Manine",
+        "Il piccolo vuole “aiutare”. Lascialo premere dappertutto, senza conseguenze."
+      ],
+      [
+        "Il collega premuroso",
+        "Ferma chi vuole “sistemare solo una cosa” sul tuo Mac."
+      ],
+      [
+        "Pausa bagno",
+        "Lascia in corso un processo lungo senza che la schermata di blocco nasconda il risultato."
+      ],
+      [
+        "Condivisione dello schermo",
+        "Mostra log e agenti dal vivo senza che nessuno, nemmeno tu, prema un tasto per sbaglio."
+      ],
+      [
+        "Scrivania condivisa",
+        "Segna il Mac come “in uso, non toccare” mentre sei in riunione lì accanto."
+      ],
+      [
+        "Piccola vendetta",
+        "Presta il portatile a chi ti sposta sempre le icone. Buona fortuna."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Come funziona",
+    "text": "Tre tasti. Nessuna finestra di mezzo.",
+    "steps": [
+      [
+        "Usa la scorciatoia",
+        "Premi <kbd>⌘⇧L</kbd> in qualsiasi app o fai clic su <strong>Lock Now</strong> nella barra dei menu."
+      ],
+      [
+        "Tutto bloccato",
+        "Ogni tasto e ogni clic viene bloccato in tutto il sistema. Il lavoro va avanti, ben visibile dietro il vetro."
+      ],
+      [
+        "Premi <kbd>ESC</kbd> per uscire",
+        "Di default (Max), il Mac si blocca appena esci. Passa a Low per sbloccare soltanto."
+      ]
+    ],
+    "alt": "Il quadrato di vetro sulla scrivania di un Mac, con il cursore all’interno e il testo in inglese: don’t touch, only look."
+  },
+  "features": {
+    "title": "Per chi lascia la tastiera da sola",
+    "text": "Una piccola app nella barra dei menu. Niente icona nel Dock, niente ingombri.",
+    "cards": [
+      [
+        "Due modalità di sicurezza",
+        "Max (predefinita) blocca il Mac nell’istante in cui premi ESC: non passa nulla. Low blocca solo tastiera e mouse."
+      ],
+      [
+        "Ogni schermo",
+        "Il blocco copre tutti i monitor insieme. Il quadrato segue il cursore dall’uno all’altro."
+      ],
+      [
+        "Le tue parole",
+        "Personalizza le due righe di testo, i colori, le dimensioni e l’opacità, in modalità chiara e scura."
+      ],
+      [
+        "La tua scorciatoia",
+        "Scegli qualsiasi scorciatoia globale. Quella predefinita è ⌘⇧L e si cambia in pochi secondi."
+      ],
+      [
+        "L’API ufficiale del vetro di Apple",
+        "Usa l’effetto vetro nativo di Apple: il quadrato sembra parte di macOS perché è fatto della stessa materia. Vero Liquid Glass su macOS 26 o versioni successive. Le versioni precedenti hanno un effetto simile."
+      ],
+      [
+        "Apri al login",
+        "Si apre in silenzio con il Mac e aspetta nella barra dei menu finché non ti serve."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Domande e risposte",
+    "items": [
+      [
+        "Che cos’è BlockedBySquare?",
+        "BlockedBySquare è un’app gratuita per la barra dei menu del Mac che blocca tastiera e mouse. Il lavoro va avanti e resta visibile sullo schermo."
+      ],
+      [
+        "Che differenza c’è tra BlockedBySquare e la schermata di blocco del Mac?",
+        "La schermata di blocco nasconde il lavoro. BlockedBySquare lo lascia in vista e blocca solo tastiera e mouse."
+      ],
+      [
+        "Come blocco la tastiera e il mouse del Mac?",
+        "Con BlockedBySquare, premi ⌘⇧L o scegli Lock Now nella barra dei menu. Premi ESC per uscire. In modalità Max, ESC blocca anche il Mac. In modalità Low, sblocca soltanto."
+      ],
+      [
+        "Perché BlockedBySquare chiede l’accesso ad Accessibilità?",
+        "macOS lo chiede a ogni app che blocca tastiera e mouse. Nessun tasto viene registrato, salvato o inviato."
+      ],
+      [
+        "Che cosa serve per usare BlockedBySquare?",
+        "BlockedBySquare richiede macOS 13 o versioni successive e un Mac con chip Apple. L’app è firmata, autenticata da Apple e in inglese."
+      ]
+    ]
+  },
+  "end": {
+    "title": "Giù le mani dal mio Mac.",
+    "text": "Gratuita. Autenticata da Apple. macOS 13 o versioni successive, con chip Apple."
+  }
+}

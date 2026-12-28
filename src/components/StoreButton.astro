@@ -1,0 +1,5 @@
+---
+interface Props { href: string; note: string; cta: string }
+const { href, note, cta } = Astro.props;
+---
+<a class="store-btn" href={href}><span class="store-btn__apple" aria-hidden="true"></span><span class="store-btn__text"><small>{note}</small><strong>{cta}</strong></span></a>

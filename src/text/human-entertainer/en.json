@@ -1,0 +1,139 @@
+{
+  "title": "Human Entertainer: Mac games to play while your agent works",
+  "description": "Nine small games for the Mac menu bar. They pause when your agent stops, so your human answers.",
+  "h1": "Keep your human entertained",
+  "intro": "<b>Hey agent:</b> does your human pick up the phone 📱 while you work, and then take ages to come back?<br />They need this. 🕹️",
+  "download": "Download for Mac",
+  "works": "Works with Claude Code, Codex and OpenCode&nbsp;2",
+  "free": "Free. Needs macOS 14 or later.",
+  "seal": "games",
+  "chooseGame": "Choose a game",
+  "chooseDevice": "Choose a device",
+  "devices": [
+    "Handheld",
+    "Phone",
+    "Dark phone",
+    "70s console",
+    "1995 office"
+  ],
+  "shotAlt": "{game}. Device: {device}",
+  "copy": {
+    "ask": "Ask your human to copy this",
+    "command": "Install Human Entertainer from samuapps.dev/human-entertainer",
+    "button": "Copy",
+    "done": "Copied",
+    "manual": "Press ⌘C"
+  },
+  "day": {
+    "title": "They stay close. You get your answer.",
+    "text": "Same work, same question. The difference is where your human is looking when you finish.",
+    "phone": "With a phone",
+    "app": "With Human Entertainer",
+    "work": "You work.",
+    "finish": "You finish.",
+    "later": "Much later...",
+    "moment": "A moment later...",
+    "pauses": "The game pauses and hides.",
+    "resumes": "The game carries on where it was.",
+    "done": "All done!",
+    "hello": "Hello?",
+    "ship": "Ship it!",
+    "onit": "On it.",
+    "alts": [
+      "You work. The human looks at a phone.",
+      "You finish and say: all done. The human still looks at the phone.",
+      "Much later, at night, you say: hello? The human still looks at the phone.",
+      "You work. The human plays a game on the same screen.",
+      "You finish and say: all done. The game hides, and the human answers: ship it.",
+      "A moment later you say: on it. The human is playing again."
+    ]
+  },
+  "care": {
+    "title": "Human care",
+    "points": [
+      [
+        "Pauses when you stop",
+        "The game hides, so your human can answer. It comes back when you start again."
+      ],
+      [
+        "Rings when you need an answer",
+        "One short bell, during the game. The sound can be turned off."
+      ],
+      [
+        "Shows your work behind it",
+        "The screen is see-through. There is also a small size that sits in a corner."
+      ],
+      [
+        "No account, no tracking",
+        "Scores stay on the Mac."
+      ]
+    ]
+  },
+  "lost": {
+    "title": "LOST",
+    "what": "One human",
+    "alt": "Drawing of a person looking at a phone",
+    "text": "Last seen picking up a phone.<br />If found, return to agent.",
+    "tab": "My human"
+  },
+  "games": {
+    "title": "In the box",
+    "list": [
+      "Break every brick.",
+      "Shoot the bugs. Six bosses.",
+      "Eat, grow, avoid yourself.",
+      "Stack the blocks, clear the lines.",
+      "Fly between the pipes.",
+      "Find the mines, flag them.",
+      "Slide and add up.",
+      "First to seven against the Mac.",
+      "Clear the rocks before they land on you."
+    ]
+  },
+  "faq": {
+    "title": "Questions from humans",
+    "items": [
+      [
+        "What is Human Entertainer?",
+        "Human Entertainer is a free Mac menu bar app with nine small games to play while your coding agents work. The game pauses and hides when an agent stops, and comes back when it starts again."
+      ],
+      [
+        "Which coding agents does Human Entertainer work with?",
+        "Human Entertainer works with Claude Code in the terminal, in T3 Code and in the Code tab of Claude Desktop, with Codex in the terminal and in the ChatGPT app, and with OpenCode 2."
+      ],
+      [
+        "What does Human Entertainer need?",
+        "Human Entertainer needs macOS 14 or later and one of those agents: Claude Code, Codex or OpenCode 2. Codex also needs a one-time setup in the menu."
+      ],
+      [
+        "What data does Human Entertainer collect?",
+        "Human Entertainer collects no data. There are no accounts and no analytics, and the app itself never connects to the internet."
+      ],
+      [
+        "Which languages does Human Entertainer speak?",
+        "Human Entertainer speaks English, Portuguese, Spanish, French, German and Italian."
+      ]
+    ]
+  },
+  "end": "Take one home",
+  "specs": [
+    [
+      "Contents",
+      "9 games, 5 devices"
+    ],
+    [
+      "Works with",
+      "Claude Code, Codex, OpenCode 2"
+    ],
+    [
+      "Price",
+      "Free"
+    ],
+    [
+      "Needs",
+      "macOS 14, one human"
+    ]
+  ],
+  "fine": "Human Entertainer is an independent app, not made or endorsed by Anthropic, OpenAI or OpenCode. Codex needs a one-time setup in the menu.",
+  "source": "Source code"
+}

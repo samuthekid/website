@@ -1,0 +1,109 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Faq from '../../../components/Faq.astro';
+import StoreButton from '../../../components/StoreButton.astro';
+import FooterLinks from '../../../components/FooterLinks.astro';
+import { LOCALES, SITE, pathsOf, text } from '../../../i18n';
+import hero from '../../../assets/shan-shui/hero.jpg';
+import scene1 from '../../../assets/shan-shui/scene-1.jpg';
+import menu from '../../../assets/shan-shui/menu.jpg';
+import scene3 from '../../../assets/shan-shui/scene-3.jpg';
+import credit from '../../../assets/shan-shui/credit.jpg';
+export const getStaticPaths = () => pathsOf('shan-shui');
+const { locale } = Astro.props;
+const t = text('shan-shui', locale);
+const NAME = 'Shan Shui Animated Wallpaper';
+const REPO = 'https://github.com/samuthekid/shan-shui-animated-wallpaper';
+const store = `https://apps.apple.com/${LOCALES[locale].store}/app/shan-shui-animated-wallpaper/id6824972219`;
+const photo = { formats: ['avif', 'webp'] as const, widths: [440, 640, 960, 1320], sizes: '(max-width: 720px) calc(100vw - 48px), 440px' };
+---
+<Base page="shan-shui" locale={locale} title={t.title} description={t.description} icon="/shan-shui/logo.png"
+  jsonLd={{
+    '@type': 'SoftwareApplication', name: NAME, description: t.description,
+    applicationCategory: 'DesktopEnhancementApplication', operatingSystem: 'macOS 26', downloadUrl: store, sameAs: REPO,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  }}>
+  <link slot="head" rel="stylesheet" href="/shan-shui/style.css" />
+  <script slot="head" is:inline src="/shan-shui/script.js" defer></script>
+
+  <header class="hero">
+    <Picture class="hero-bg" src={hero} alt="" formats={['avif', 'webp']} widths={[640, 960, 1200, 1800, 2880]} quality={35} sizes="100vw" loading="eager" fetchpriority="high" />
+    <div class="hero-inner">
+      <img class="logo" src="/shan-shui/logo.png" alt="" width="128" height="128" />
+      <h1>{NAME}</h1>
+      <p class="tagline">{t.tagline}</p>
+
+      <div class="store-buttons">
+        <StoreButton href={store} note={t.store[0]} cta={t.store[1]} />
+      </div>
+      <p class="links">{t.requires}</p>
+      <p class="links"><a href={REPO}>{t.github}</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="row reveal">
+      <div>
+        <h2>{t.what.title}</h2>
+        <p>{t.what.text}</p>
+      </div>
+      <figure><Picture {...photo} src={scene1} alt={t.what.alt} /></figure>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>{t.yours.title}</h2>
+        <ul class="points">{t.yours.points.map((p) => <li set:html={p} />)}</ul>
+      </div>
+      <figure><Picture {...photo} src={menu} alt={t.yours.alt} /></figure>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>{t.quiet.title}</h2>
+        <ul class="points">{t.quiet.points.map((p) => <li set:html={p} />)}</ul>
+        <p set:html={t.quiet.text} />
+      </div>
+      <figure><Picture {...photo} src={scene3} alt={t.quiet.alt} /></figure>
+    </section>
+
+    <section class="row lock reveal" id="lock-screen">
+      <div class="wide">
+        <h2>{t.lock.title}</h2>
+        <p>{t.lock.text}</p>
+      </div>
+      <div>
+        <h3>{t.still.title}</h3>
+        <p>{t.still.text}</p>
+        <ol>{t.still.steps.map((s) => <li set:html={s} />)}</ol>
+        <p>{t.still.back}</p>
+      </div>
+      <div>
+        <h3>{t.moving.title}</h3>
+        <p set:html={t.moving.text} />
+        <p set:html={t.moving.version} />
+        <ol>{t.moving.steps.map((s) => <li set:html={s.replace('{plugin}', `${REPO}/releases/latest/download/ShanShuiLockScreen.zip`)} />)}</ol>
+        <p>{t.moving.uninstall}</p>
+      </div>
+    </section>
+
+    <section class="row reveal">
+      <div>
+        <h2>{t.credit.title}</h2>
+        <p set:html={t.credit.text} />
+      </div>
+      <figure><Picture {...photo} src={credit} alt={t.credit.alt} /></figure>
+    </section>
+
+    <Faq {...t.faq} />
+
+    <section class="cta">
+      <h2>{t.tagline}</h2>
+      <StoreButton href={store} note={t.store[0]} cta={t.store[1]} />
+      <p>{t.requires}</p>
+    </section>
+  </main>
+
+  <Fragment slot="footer"><FooterLinks page="shan-shui" locale={locale} repo={REPO} /></Fragment>
+</Base>

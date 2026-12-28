@@ -1,0 +1,145 @@
+{
+  "title": "BlockedBySquare: bloquea el teclado y el ratón del Mac",
+  "description": "Aléjate. Deja trabajar a los agentes. Un cuadrado de cristal bloquea el teclado y el ratón del Mac: se puede mirar, pero no tocar.",
+  "h1": "Aléjate.<br />Deja trabajar a los agentes.",
+  "sub": "Bloquea todas las teclas y los clics de tu Mac: se mira, pero no se toca.",
+  "store": [
+    "Descargar para",
+    "macOS"
+  ],
+  "hint": "¿ves el cuadrado de cristal? ese es el bloqueo",
+  "phrases": [
+    [
+      "no tocar 🚫",
+      "solo mirar 👀"
+    ],
+    [
+      "agentes trabajando 🤖",
+      "manos quietas ✋"
+    ],
+    [
+      "vuelvo en 5 min ⏳",
+      "mira, pero no toques 👀"
+    ],
+    [
+      "no molestar 🔒",
+      "sigue en marcha ▶️"
+    ]
+  ],
+  "why": {
+    "title": "¿Por qué?",
+    "text": "Porque en cuanto te alejas, alguien toca algo.",
+    "cards": [
+      [
+        "A por un café",
+        "Tus agentes están a mitad de una tarea. Bloquea, ve a por otro café y vuelve con el trabajo hecho."
+      ],
+      [
+        "El gato",
+        "Se pasea por los teclados. Ahora se pasea por un cuadrado de cristal."
+      ],
+      [
+        "Manitas",
+        "El peque quiere “ayudar”. Déjale aporrear el trackpad, sin consecuencias."
+      ],
+      [
+        "El compañero servicial",
+        "Frena a ese compañero que quiere “arreglar solo una cosa” en tu Mac."
+      ],
+      [
+        "Una pausa para ir al baño",
+        "Deja un proceso largo en marcha sin que la pantalla bloqueada tape el resultado."
+      ],
+      [
+        "Pantalla compartida",
+        "Enseña logs y agentes en directo sin que nadie, ni siquiera tú, pulse una tecla por error."
+      ],
+      [
+        "Mesa compartida",
+        "Marca tu Mac como “en uso, no tocar” mientras estás en una reunión ahí al lado."
+      ],
+      [
+        "Pequeña venganza",
+        "Deja el portátil a ese amigo que te cambia los iconos de sitio. Suerte."
+      ]
+    ]
+  },
+  "how": {
+    "title": "Cómo funciona",
+    "text": "Tres teclas. Ninguna ventana de por medio.",
+    "steps": [
+      [
+        "Usa el atajo",
+        "Pulsa <kbd>⌘⇧L</kbd> en cualquier app o haz clic en <strong>Lock Now</strong> en la barra de menús."
+      ],
+      [
+        "Todo bloqueado",
+        "Todas las teclas y los clics se bloquean en todo el sistema. Tu trabajo sigue en marcha, bien visible detrás del cristal."
+      ],
+      [
+        "Pulsa <kbd>ESC</kbd> para salir",
+        "Por defecto (Max), el Mac se bloquea en cuanto sales. Cambia a Low para solo desbloquear."
+      ]
+    ],
+    "alt": "El cuadrado de cristal sobre el escritorio de un Mac, con el cursor dentro y el texto en inglés: don’t touch, only look."
+  },
+  "features": {
+    "title": "Para quienes dejan el teclado solo",
+    "text": "Una pequeña app en la barra de menús. Sin icono en el Dock, sin trastos.",
+    "cards": [
+      [
+        "Dos modos de seguridad",
+        "Max (por defecto) bloquea el Mac en el instante en que pulsas ESC: no pasa nada. Low solo bloquea el teclado y el ratón."
+      ],
+      [
+        "Todas las pantallas",
+        "El bloqueo cubre todos los monitores a la vez. El cuadrado sigue al cursor entre ellos."
+      ],
+      [
+        "Tus palabras",
+        "Personaliza las dos líneas de texto, los colores, el tamaño y la opacidad, en modo claro y oscuro."
+      ],
+      [
+        "Tu atajo",
+        "Elige cualquier atajo global para bloquear. El predeterminado es ⌘⇧L y se cambia en segundos."
+      ],
+      [
+        "La API oficial de cristal de Apple",
+        "Usa el efecto de cristal nativo de Apple: el cuadrado parece parte de macOS porque está hecho de lo mismo. Liquid Glass auténtico en macOS 26 o posterior. Las versiones anteriores tienen un efecto parecido."
+      ],
+      [
+        "Abrir al iniciar sesión",
+        "Se abre en silencio con tu Mac y espera en la barra de menús hasta que la necesites."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Preguntas y respuestas",
+    "items": [
+      [
+        "¿Qué es BlockedBySquare?",
+        "BlockedBySquare es una app gratuita para la barra de menús del Mac que bloquea el teclado y el ratón. Tu trabajo sigue en marcha y visible en la pantalla."
+      ],
+      [
+        "¿En qué se diferencia BlockedBySquare de la pantalla bloqueada del Mac?",
+        "La pantalla bloqueada oculta tu trabajo. BlockedBySquare lo deja a la vista y solo bloquea el teclado y el ratón."
+      ],
+      [
+        "¿Cómo bloqueo el teclado y el ratón del Mac?",
+        "Con BlockedBySquare, pulsa ⌘⇧L o elige Lock Now en la barra de menús. Pulsa ESC para salir. En el modo Max, ESC también bloquea el Mac. En el modo Low, solo desbloquea."
+      ],
+      [
+        "¿Por qué necesita BlockedBySquare acceso a Accesibilidad?",
+        "macOS lo pide a todas las apps que bloquean el teclado y el ratón. No se registra, guarda ni envía ninguna tecla."
+      ],
+      [
+        "¿Qué necesita BlockedBySquare?",
+        "BlockedBySquare requiere macOS 13 o posterior y un Mac con Apple silicon. La app está firmada, certificada por Apple y en inglés."
+      ]
+    ]
+  },
+  "end": {
+    "title": "No toques mi Mac.",
+    "text": "Gratis. Certificada por Apple. macOS 13 o posterior, con Apple silicon."
+  }
+}
