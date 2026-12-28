@@ -2,6 +2,7 @@
 
 `npm run build` runs `check.mjs`, which stops the build (and so the deploy) when a page breaks a rule marked with (checked).
 When you add a rule, add it here, and to `check.mjs` when a script can check it.
+To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md`.
 
 ## Every page
 
@@ -10,6 +11,7 @@ When you add a rule, add it here, and to `check.mjs` when a script can check it.
 - A shared link shows a picture made for that project, not a screenshot of the page: `public/<project>/share.jpg`, 1200x630, and `public/share.jpg` for the home page. (checked: it exists and has the right size)
   - The app name or its promise in large letters, one short line, one strong visual of the product. This is what people see on social media and in chats. No buttons and no small text: people see it small, in a chat.
   - Draw it in `sources/share/share.html`, then run `sources/share/render.sh`. `Base.astro` adds the tags. A privacy policy has them in its own HTML.
+- No broken links, one `<h1>`, its own canonical address, and the same `hreflang` links in all the languages. (checked)
 - Images and fonts are separate files, never `data:` inside the HTML. Embedded images made the Human Entertainer page 1.68 MB, with a Lighthouse score of 61. (checked)
 - All the text is in the HTML, not added by a script, so that search engines and AIs can read it.
 - Pictures are sharp on Retina screens: the source has 2 to 3 times the width shown. Astro makes the smaller sizes, so the page stays light.
@@ -36,7 +38,7 @@ When you add a rule, add it here, and to `check.mjs` when a script can check it.
 
 ## Languages
 
-- Every page except the privacy policies exists in the 11 languages of `src/i18n.ts`. A new or changed text changes in all of them. (keys, tags and placeholders are checked)
+- Every page except the privacy policies exists in the 11 languages of `src/i18n.ts`. A new or changed text changes in all of them. (checked, also the keys, tags and placeholders)
 - The addresses of the English pages never change.
 - Never redirect by language: Google asks sites not to. `src/components/LanguageHint.astro` offers the page in the language of the device, until the visitor picks a language or closes it.
 - Do not promise features that the app does not have. Say so when the app does not speak the language of the page.
@@ -45,14 +47,14 @@ When you add a rule, add it here, and to `check.mjs` when a script can check it.
 ## Search engines
 
 - `sitemap.mjs` sets the date of a page only when its text changes. Commit `lastmod.json` with the change. Never set a date by hand.
-- After each deploy is live, run `npm run indexnow`. It tells Bing which pages changed.
+- Publish with `npm run release`. It pushes, waits for the live site and tells Bing which pages changed (`npm run indexnow`).
 - The site icon is a PNG. Google does not list SVG as a supported format.
-- `public/llms.txt` has the same facts as the pages. The home page links to it.
+- `public/llms.txt` has the same facts as the pages. The home page links to it, and it lists every app. (checked)
 - A wrong address shows `404.astro`, in the language of the address, with a link to the home page.
 
 ## Before you publish
 
-- Test every changed page with Lighthouse on phone, tablet and desktop. A change in a shared file changes all pages.
-- Look for cut text and for a menu that covers something, at 320 px and in German.
+- Test every changed page with Lighthouse on phone, tablet and desktop: `npm run test:lighthouse -- /<app>/`. A change in a shared file changes all pages.
+- Look for cut text, blurry pictures and a menu that covers something: `npm run test:layout`. It opens every page at 11 sizes, from 320 px.
 - `npm audit` must report 0 vulnerabilities.
-- A push to `main` publishes the site.
+- A push to `main` publishes the site. `.githooks/pre-push` runs all the tests first and stops the push when one fails. Do not skip it with `--no-verify` unless the user asks.

@@ -6,6 +6,11 @@
     "dev": "astro dev",
     "build": "astro build && node sitemap.mjs && node check.mjs",
     "preview": "astro preview",
+    "prepare": "git config core.hooksPath .githooks || true",
+    "test": "node tests/before-push.mjs",
+    "test:layout": "node tests/layout.mjs",
+    "test:lighthouse": "zsh tests/lighthouse.sh",
+    "release": "git push origin main && node tests/live.mjs && npm run indexnow",
     "indexnow": "node indexnow.mjs"
   },
   "dependencies": {

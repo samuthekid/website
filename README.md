@@ -13,6 +13,8 @@ A push to `main` starts the deploy: Cloudflare Workers builds the site and serve
 - `sources/share/` — the design of the pictures of shared links; `render.sh` makes the `share.jpg` files in `public/`
 - `unpublished/mutemi-app/` — the MuteMi page, out of the site for now
 - `sitemap.mjs`, `lastmod.json` — the sitemap, with the date of the last text change of each page (commit `lastmod.json`)
+- `tests/` — the tests that `.githooks/pre-push` runs before a push to `main`. A failed test stops the push (`npm install` turns the hook on)
+- `.claude/skills/app-page/` — the process to add or change a page, step by step
 - `check.mjs` — the rules in `CLAUDE.md`, checked at the end of each build
 
 The rules for all pages are in [`CLAUDE.md`](CLAUDE.md). Read them before you change or add a page.
@@ -23,6 +25,10 @@ The rules for all pages are in [`CLAUDE.md`](CLAUDE.md). Read them before you ch
 npm install
 npm run dev      # local preview
 npm run build    # build, sitemap and check
+npm run test:layout                      # 11 screen sizes, needs npm run preview
+npm run test:lighthouse -- /shan-shui/   # 3 devices, needs npm run preview
+npm test         # everything that a push to main runs
+npm run release  # push main, wait for the live site, tell Bing
 npm run indexnow # after a deploy: tell Bing which pages changed
 ```
 
