@@ -56,7 +56,7 @@ Copy the page that is most like the new one: `blocked-by-square` is the simplest
 
 ```sh
 npm run build                                # the rules, links, hreflang, structured data
-npm run preview                              # in a second terminal; restart it after each build
+npm run preview                              # restart it after each build. Started by an agent it stays open: stop it with `npx astro preview stop` or by its port
 npm run test:layout                          # 11 screens, cut text, menu, hero button, sharp pictures, JavaScript errors
 npm run test:lighthouse -- /<app>/           # all languages, 3 devices, about 1 minute for each app
 ```
