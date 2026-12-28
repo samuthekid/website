@@ -1,15 +1,16 @@
 // The tests before the site is published. .githooks/pre-push runs them. By hand: npm test (it compares HEAD with origin/main).
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 1e9 }).trim();
 const stop = (why) => { console.error(`\nSTOPPED, nothing was published: ${why}`); process.exit(1); };
-const step = (name, command, ...args) => {
+let BASE; // The address of the preview.
+const step = async (name, command, ...args) => {
   console.log(`\n== ${name}`);
-  if (spawnSync(command, args, { stdio: 'inherit', env: { ...process.env, BASE } }).status !== 0) stop(name);
+  const [code] = await once(spawn(command, args, { stdio: 'inherit', env: { ...process.env, ...(BASE && { BASE }) } }), 'close');
+  if (code !== 0) stop(name);
 };
-const PORT = 4399;
-const BASE = `http://localhost:${PORT}`;
 const head = git('rev-parse', 'HEAD');
 const sha = process.argv[2] ?? head;
 let base = process.argv[3] ?? git('rev-parse', 'origin/main');
@@ -31,9 +32,9 @@ for (const l of git('diff', '-U0', '--no-color', '--no-ext-diff', base, sha).spl
 }
 if (found.length) stop(`an email or a secret in ${found.join(', ')}`);
 
-if (spawnSync('npm', ['ls'], { stdio: 'ignore' }).status !== 0) step('Install', 'npm', 'ci');
-step('0 vulnerabilities', 'npm', 'audit');
-step('Build and rules', 'npm', 'run', 'build');
+if (spawnSync('npm', ['ls'], { stdio: 'ignore' }).status !== 0) await step('Install', 'npm', 'ci');
+await step('0 vulnerabilities', 'npm', 'audit');
+await step('Build and rules', 'npm', 'run', 'build');
 if (git('status', '--porcelain', 'lastmod.json')) stop('lastmod.json has new dates. Commit it.');
 
 // Download and store links. Only a warning: the problem can be on the other side. HEAD requests, and never to the file itself.
@@ -60,12 +61,13 @@ for (const f of git('diff', '--name-only', base, sha).split('\n').filter(Boolean
   else pages.add(app && existsSync(`dist/${app}/index.html`) ? `/${app}/` : '/');
 }
 if (pages.size) {
-  const server = spawn('node_modules/.bin/astro', ['preview', '--port', PORT], { stdio: 'ignore' });
-  process.on('exit', () => server.kill());
-  const ours = () => fetch(BASE).then((r) => r.text()).then((t) => t === readFileSync('dist/index.html', 'utf8')).catch(() => false);
-  for (let i = 0; !(await ours()); i++) { if (i > 40) stop(`the preview did not start on port ${PORT}`); await new Promise((r) => setTimeout(r, 250)); }
-  step('Layout', 'node', 'tests/layout.mjs');
-  step('Lighthouse', 'zsh', 'tests/lighthouse.sh', pages.has('/') ? '/' : [...pages].join('|'));
+  // Inside this process, so that it always ends with it. `astro preview` can stay open and answer the next test with old pages.
+  const { preview } = await import('astro');
+  const server = await preview({ root: process.cwd(), logLevel: 'error', server: { port: 4399 } });
+  BASE = `http://localhost:${server.port}`;
+  if ((await (await fetch(BASE)).text()) !== readFileSync('dist/index.html', 'utf8')) stop(`${BASE} does not have the pages of this folder`);
+  await step('Layout', 'node', 'tests/layout.mjs');
+  await step('Lighthouse', 'zsh', 'tests/lighthouse.sh', pages.has('/') ? '/' : [...pages].join('|'));
 } else console.log('\nNo page changed: no layout test and no Lighthouse');
 console.log('\nAll tests ok');
 process.exit(0);
