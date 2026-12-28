@@ -22,12 +22,12 @@ one() {
 if [[ $1 = one ]]; then one $2 $3; exit; fi
 pages=($(sed -n 's|.*<loc>https://samuapps.dev\(.*\)</loc>.*|\1|p' dist/sitemap.xml | grep -E -- "${1:-/}"))
 for d in phone tablet desktop; do for p in $pages; do echo $d $p; done; done | xargs -P 4 -L 1 zsh tests/lighthouse.sh one | tee $OUT/all.txt
-# A busy Mac can cost a point: the pages that failed run again, up to 2 times, one at a time.
+# A busy Mac can cost a point in Performance: those pages run again, up to 2 times, one at a time.
 for try in 1 2; do
-  grep -q '^FAIL' $OUT/all.txt || break
+  grep '^FAIL' $OUT/all.txt | grep -v 'Performance 100,' | awk '{print $2, $3}' > $OUT/again.txt
+  [[ -s $OUT/again.txt ]] || break
   echo "Again, one at a time:"
-  grep '^FAIL' $OUT/all.txt | awk '{print $2, $3}' > $OUT/again.txt
-  sed -i '' '/^FAIL/d' $OUT/all.txt
+  sed -i '' '/^FAIL/{/Performance 100,/!d;}' $OUT/all.txt
   xargs -L 1 zsh tests/lighthouse.sh one < $OUT/again.txt | tee -a $OUT/all.txt
 done
 n=$(grep -c '^ok' $OUT/all.txt)
