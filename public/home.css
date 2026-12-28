@@ -65,5 +65,7 @@ body {
   border-radius: 15px;
   display: block;
 }
+/* The PNG logos have a transparent margin; the SVG logo has none. */
+.app-card img[src$=".svg"] { padding: 6px; }
 .app-card__name { font-size: 1.25rem; font-weight: 600; }
 .app-card__tagline { font-size: 0.95rem; color: var(--text-soft); }

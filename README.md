@@ -7,6 +7,7 @@ Everything public lives in `public/`. Cloudflare Workers serves only that folder
 - `public/mutemi-app/` — **MuteMi** marketing page + privacy policy
 - `public/blocked-by-square/` — **BlockedBySquare** marketing page + privacy policy
 - `public/shan-shui/` — **Shan Shui Animated Wallpaper** page + privacy policy
+- `public/human-entertainer/` — **Human Entertainer** page + privacy policy (generated in another project; do not edit here)
 
 Local preview: `python3 -m http.server -d public 8123`
 

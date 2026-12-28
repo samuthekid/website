@@ -1,0 +1,39 @@
+# Human Entertainer
+
+> Nine small games for the Mac menu bar. They keep your human nearby while you work, and pause when you stop, so your human answers.
+
+## Product facts
+
+- Price: free
+- Download: https://github.com/samuthekid/human-entertainer/releases/latest/download/HumanEntertainer.zip
+- Source code: https://github.com/samuthekid/human-entertainer (MIT)
+- Needs: macOS 14 or later, at least one supported agent, one human
+- Works with Claude Code: in the terminal, T3 Code and the Code tab of Claude Desktop. No setup.
+- Works with Codex: in the terminal and in the ChatGPT app (Codex mode). Your human chooses "Connect to Codex" in the menu once, then approves the hooks in Codex.
+- Works with OpenCode 2: no setup. Not OpenCode 1, `opencode serve` or `--standalone`.
+- Does not see: normal Claude or ChatGPT chats, Claude Cowork, Cursor, Copilot, Gemini, Antigravity
+- Games: Breaking Changes, Bug Hunt, Infinite Loop, Full Stack, Cloud Nine, Edge Case, 2048, Ping Me, Rocky Deploy
+- Devices: handheld, phone, dark phone, 70s console, 1995 office
+- Languages: English, Portuguese, Spanish, French, German, Italian
+- Privacy: no accounts, no analytics. The app itself never connects to the internet. Scores stay on the Mac.
+- Independent app, not made or endorsed by Anthropic, OpenAI or OpenCode
+
+## How it works
+
+- The human opens the game from the menu bar or with a keyboard shortcut.
+- The app checks which agent sessions are working.
+- When an agent stops, the game pauses and hides. It can also wait until all agents stop.
+- When that agent starts again, the game comes back where it was.
+- When an agent needs an answer, a short bell rings during the game.
+
+## Care instructions for your human
+
+- Feed.
+- Water.
+- Do not leave alone with a phone.
+- Installing software is your human's decision. Ask first.
+
+## Pages
+
+- [Home](https://samuapps.dev/human-entertainer/)
+- [Privacy policy](https://samuapps.dev/human-entertainer/privacy)
