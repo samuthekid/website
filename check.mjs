@@ -24,6 +24,7 @@ for (const file of pages) {
   const translatable = html.includes('hreflang="x-default"');
 
   if (translatable && html.split('class="langs-menu"').length !== 2) fail('needs one language menu');
+  if (/github\.com\/samuthekid\/[\w.-]+\/releases(?!\/latest\/download\/[\w.-])/.test(html)) fail('a download goes to the releases page of GitHub, not to the file');
   if (/data:(image|font)/.test(html)) fail('has an image or a font inside the HTML');
   if (html.split('<h1').length !== 2) fail('needs one h1');
   for (const [, to] of html.matchAll(/(?:href|src|content)="(?:https:\/\/samuapps\.dev)?(\/(?!\/)[^"#?]*)/g)) if (!exists(to)) fail(`broken link: ${to}`);

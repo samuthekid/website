@@ -20,6 +20,7 @@ To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md
 ## App pages
 
 - One download button in the hero and another one at the end of the page. Both go to the same address. (checked)
+- The download buttons start the download at once: the App Store, or the file of the latest official release, `https://github.com/samuthekid/<repo>/releases/latest/download/<file>`. Never the releases page of GitHub. (checked)
 - The hero download button is visible without a scroll, on phones too.
 - A section with at least 5 questions and answers near the end, always with `src/components/Faq.astro`. (checked)
   - Write for people first. Google and AI services quote single answers, so each one must make sense alone: name the app, not "it".
