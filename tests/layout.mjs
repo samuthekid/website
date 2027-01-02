@@ -11,7 +11,7 @@ const SCREENS = [[320, 568], [360, 740], [390, 844], [430, 932], [844, 390], [76
 // ponytail: waits for a new Retina capture. Delete the name when the picture changes.
 const KNOWN_BLURRY = /\/menu\./;
 const pages = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/samuapps\.dev(.*?)<\/loc>/g)]
-  .map((m) => m[1]).filter((p) => !p.endsWith('/privacy') && new RegExp(process.argv[2] ?? '').test(p));
+  .map((m) => m[1]).filter((p) => !/\/(privacy|support)$/.test(p) && new RegExp(process.argv[2] ?? '').test(p));
 
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   ['--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${mkdtempSync(`${tmpdir()}/layout-`)}`, 'about:blank'], { stdio: 'ignore' });

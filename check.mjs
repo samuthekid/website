@@ -42,7 +42,8 @@ for (const file of pages) {
   if (!footer.includes(`href="/${prefix && `${prefix}/`}"`) && !footer.includes('href="../"')) fail('no link to the home page in the footer');
 
   const links = [...html.matchAll(DOWNLOAD)].map((m) => ({ to: m[1], at: m.index }));
-  if (page.endsWith('/privacy.html')) {
+  // The policy of an app can be online before its page. It has no button until then.
+  if (page.endsWith('/privacy.html') && existsSync(`dist/${file.replace('privacy.html', 'index.html')}`)) {
     const app = readFileSync(`dist/${file.replace('privacy.html', 'index.html')}`, 'utf8');
     if (!links.some((l) => l.at > html.lastIndexOf('<h2') && app.includes(`href="${l.to}"`))) fail('no download button at the end, or not to the address of the app page');
   }

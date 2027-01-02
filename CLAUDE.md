@@ -28,7 +28,7 @@ To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md
   - Answer in the first sentence. Use 2 to 4 short sentences with exact facts: versions, price, shortcuts, supported tools.
   - Cover what the app is, its price, what it needs, its privacy and what makes it different.
   - Keep the facts the same as in the app, in `llms.txt` and in the privacy policy.
-- A privacy policy, in English only. It ends with a download button for the same address. Its text is formal, also when the app page is playful. (checked)
+- A privacy policy, in English only. It ends with a download button for the same address. Its text is formal, also when the app page is playful. The policy can be online before the app page: it has no button until then. (checked)
 
 - The GitHub repo of each app links to its page here, in the README and in the About box (description and website). Do not change another repo from here: check it, and tell the user what is missing.
 
@@ -39,7 +39,7 @@ To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md
 
 ## Languages
 
-- Every page except the privacy policies exists in the 11 languages of `src/i18n.ts`. A new or changed text changes in all of them. (checked, also the keys, tags and placeholders)
+- Every page except the privacy policies and the support pages exists in the 11 languages of `src/i18n.ts`. A new or changed text changes in all of them. (checked, also the keys, tags and placeholders)
 - The addresses of the English pages never change.
 - Never redirect by language: Google asks sites not to. `src/components/LanguageHint.astro` offers the page in the language of the device, until the visitor picks a language or closes it.
 - Do not promise features that the app does not have. Say so when the app does not speak the language of the page.

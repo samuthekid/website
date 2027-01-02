@@ -1,6 +1,6 @@
 // After a push: waits for the Cloudflare build of the commit, compares the live site with dist/, then checks the GitHub repos of the apps. npm run release runs it.
 import { execFileSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 
 const SITE = 'https://samuapps.dev';
 const API = 'https://api.github.com/repos/samuthekid';
@@ -45,7 +45,7 @@ if (waiting.length) { console.error(`NOT LIVE after 4 minutes. Look at the build
 console.log(`Live: all ${total} files are there`);
 
 // Other repos are not changed from here, so these are only warnings.
-for (const app of readdirSync('dist').filter((f) => f !== '404.html' && readdirSync('dist', { recursive: true }).includes(`${f}/privacy.html`))) {
+for (const app of readdirSync('dist').filter((f) => f !== '404.html' && readdirSync('dist', { recursive: true }).includes(`${f}/privacy.html`) && existsSync(`dist/${f}/index.html`))) {
   const repo = readFileSync(`dist/${app}/index.html`, 'utf8').match(/github\.com\/samuthekid\/([\w.-]+)"/)?.[1];
   const get = (path, accept) => fetch(`${API}/${repo}${path}`, { headers: { accept } }).then((r) => (r.ok ? r.text() : '')).catch(() => '');
   const about = JSON.parse((await get('', 'application/json')) || '{}');
