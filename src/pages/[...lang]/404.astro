@@ -6,7 +6,7 @@ export const getStaticPaths = () => pathsOf('404');
 const { locale } = Astro.props;
 const t = text('404', locale);
 ---
-<Base page="404" locale={locale} title={t.title} description={t.text} icon="/favicon.png" noindex>
+<Base page="404" locale={locale} title={t.title} description={t.text} icon="/favicon-404.png" noindex>
   <link slot="head" rel="stylesheet" href="/home.css" />
   <main>
     <section class="intro">
