@@ -1,0 +1,97 @@
+{
+  "title": "MuteMi: silenzia tutti i microfoni del Mac con ⌘F5",
+  "description": "MuteMi è un’app gratuita per la barra dei menu del Mac che silenzia tutti i microfoni insieme con ⌘F5. L’icona diventa rossa quando sei in muto.",
+  "tagline": "Tutti i microfoni. Una scorciatoia.",
+  "store": [
+    "Scarica dal",
+    "Mac App Store"
+  ],
+  "soon": "Presto sul",
+  "requires": "Richiede macOS 14 o successivo. L’app è in inglese.",
+  "free": "Gratis",
+  "full": "Richiede la Full Version, un acquisto unico",
+  "mute": {
+    "title": "Una scorciatoia, tutti i microfoni",
+    "text": "Premi ⌘F5 in qualsiasi app, o usa il menu. MuteMi silenzia tutti i microfoni del Mac, non solo quello predefinito. L’icona nella barra dei menu resta rossa finché sei in muto. Anche un microfono che colleghi nel frattempo viene silenziato.",
+    "alt": "Il menu di MuteMi sotto un’icona rossa del microfono, con Unmute, Sound Input Settings, MuteMi Settings e Quit"
+  },
+  "mics": {
+    "title": "Tutti i tuoi microfoni nel menu",
+    "text": "Vedi tutti i microfoni collegati, fai clic su uno per renderlo predefinito e regola il volume di ognuno con il suo cursore.",
+    "alt": "Il menu di MuteMi con un elenco di due microfoni, ognuno con un cursore del volume"
+  },
+  "notes": {
+    "title": "Scopri quando qualcosa cambia",
+    "text": "Ricevi una notifica quando silenzi i microfoni, quando li riattivi e quando il Mac cambia microfono.",
+    "alts": [
+      "Notifica di MuteMi: Mics Muted",
+      "Notifica di MuteMi: Mics Active",
+      "Notifica di MuteMi: Input Device Changed, MacBook Pro Microphone"
+    ]
+  },
+  "plans": {
+    "title": "Gratis e Full Version",
+    "free": [
+      "Silenziare e riattivare tutti i microfoni con ⌘F5 o dal menu",
+      "Icona rossa finché sei in muto",
+      "Anche i nuovi microfoni vengono silenziati",
+      "Apertura al login, se vuoi"
+    ],
+    "full": [
+      "Elenco dei microfoni, e un clic per cambiare quello predefinito",
+      "Volume di ogni microfono",
+      "Notifiche quando silenzi, riattivi o cambi microfono"
+    ],
+    "note": "Un acquisto nell’app, tuo per sempre. Senza abbonamento e senza account."
+  },
+  "quiet": {
+    "title": "Discreta e privata",
+    "points": [
+      "<strong>Nessun audio.</strong> MuteMi non registra e non ascolta mai l’audio.",
+      "<strong>Nessun dato.</strong> Nessun account, tracciamento o statistica.",
+      "<strong>Nessun accesso speciale.</strong> MuteMi non chiede Accessibilità né Monitoraggio input.",
+      "<strong>Internet non serve.</strong> Solo per acquistare o ripristinare la Full Version."
+    ]
+  },
+  "faq": {
+    "title": "Domande e risposte",
+    "items": [
+      [
+        "Che cos’è MuteMi?",
+        "MuteMi è un’app per la barra dei menu del Mac che silenzia e riattiva tutti i microfoni insieme. Premi ⌘F5 o usa il suo menu. L’icona resta rossa finché i microfoni sono silenziati."
+      ],
+      [
+        "Come silenzio tutti i microfoni del Mac insieme?",
+        "Installa MuteMi e premi ⌘F5. MuteMi silenzia tutti i microfoni collegati, in tutte le app. Premi di nuovo ⌘F5 per riattivarli."
+      ],
+      [
+        "MuteMi è gratis?",
+        "Sì. MuteMi è gratis, e anche silenziare tutti i microfoni. L’elenco dei microfoni, il volume di ognuno e le notifiche richiedono la MuteMi Full Version, un acquisto unico nell’app."
+      ],
+      [
+        "Quanto costa la MuteMi Full Version?",
+        "Il prezzo della MuteMi Full Version dipende dal Paese, e l’app lo mostra prima dell’acquisto. Paghi una volta sola: non ci sono abbonamenti né account."
+      ],
+      [
+        "Ho comprato MuteMi 1.0. Devo pagare di nuovo?",
+        "No. Se hai comprato MuteMi 1.0, hai la Full Version in MuteMi 1.1 senza pagare altro."
+      ],
+      [
+        "MuteMi silenzia un microfono che collego dopo?",
+        "Sì. Se colleghi un microfono mentre MuteMi è in muto, MuteMi silenzia anche quel microfono."
+      ],
+      [
+        "MuteMi funziona senza internet?",
+        "Sì. Una volta installata, MuteMi funziona senza internet. La connessione serve solo per acquistare o ripristinare la Full Version."
+      ],
+      [
+        "MuteMi ascolta il mio microfono o raccoglie dati?",
+        "No. MuteMi non registra e non ascolta mai l’audio, e non raccoglie dati. Cambia solo il muto, il volume e il microfono predefinito del Mac."
+      ],
+      [
+        "Di cosa ha bisogno MuteMi?",
+        "MuteMi richiede macOS 14 o successivo, su un Mac con Intel o Apple silicon. Non chiede l’accesso ad Accessibilità né a Monitoraggio input. I suoi menu sono in inglese."
+      ]
+    ]
+  }
+}

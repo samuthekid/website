@@ -1,0 +1,93 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Faq from '../../../components/Faq.astro';
+import StoreButton from '../../../components/StoreButton.astro';
+import FooterLinks from '../../../components/FooterLinks.astro';
+import { pathsOf, text } from '../../../i18n';
+import menu from '../../../assets/mutemi-app/menu.png';
+import microphones from '../../../assets/mutemi-app/microphones.png';
+import muted from '../../../assets/mutemi-app/muted.png';
+import active from '../../../assets/mutemi-app/active.png';
+import changed from '../../../assets/mutemi-app/changed.png';
+export const getStaticPaths = () => pathsOf('mutemi-app');
+const { locale } = Astro.props;
+const t = text('mutemi-app', locale);
+// Not in the App Store yet: the buttons go nowhere. On the release, set it to https://apps.apple.com/app/id6779623546
+const store: string | undefined = undefined;
+const button = { href: store, note: store ? t.store[0] : t.soon, cta: t.store[1] };
+const photo = { formats: ['avif', 'webp'] as const, widths: [440, 640, 900], sizes: '(max-width: 720px) calc(100vw - 48px), 440px' };
+---
+<Base page="mutemi-app" locale={locale} title={t.title} description={t.description} icon="/mutemi-app/logo.png"
+  jsonLd={{
+    '@type': 'SoftwareApplication', name: 'MuteMi', description: t.description,
+    applicationCategory: 'UtilitiesApplication', operatingSystem: 'macOS 14',
+    ...(store && { downloadUrl: store, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } }),
+  }}>
+  <link slot="head" rel="stylesheet" href="/mutemi-app/style.css" />
+
+  <header class="hero">
+    <img class="logo" src="/mutemi-app/logo.png" alt="" width="128" height="128" />
+    <h1>MuteMi</h1>
+    <p class="tagline">{t.tagline}</p>
+    <div class="store-buttons"><StoreButton {...button} /></div>
+    <p class="requires">{t.requires}</p>
+  </header>
+
+  <main>
+    <section class="row">
+      <div>
+        <p class="badge">{t.free}</p>
+        <h2>{t.mute.title}</h2>
+        <p>{t.mute.text}</p>
+      </div>
+      <figure><Picture {...photo} src={menu} alt={t.mute.alt} /></figure>
+    </section>
+
+    <section class="row">
+      <div>
+        <p class="badge full">{t.full}</p>
+        <h2>{t.mics.title}</h2>
+        <p>{t.mics.text}</p>
+      </div>
+      <figure><Picture {...photo} src={microphones} alt={t.mics.alt} /><figcaption>Full Version</figcaption></figure>
+    </section>
+
+    <section class="row">
+      <div>
+        <p class="badge full">{t.full}</p>
+        <h2>{t.notes.title}</h2>
+        <p>{t.notes.text}</p>
+      </div>
+      <figure>{[muted, active, changed].map((src, i) => <Picture {...photo} src={src} alt={t.notes.alts[i]} />)}<figcaption>Full Version</figcaption></figure>
+    </section>
+
+    <section class="plans">
+      <h2>{t.plans.title}</h2>
+      <div class="card">
+        <h3>{t.free}</h3>
+        <ul>{t.plans.free.map((p) => <li>{p}</li>)}</ul>
+      </div>
+      <div class="card">
+        <h3>MuteMi Full Version</h3>
+        <ul>{t.plans.full.map((p) => <li>{p}</li>)}</ul>
+        <p>{t.plans.note}</p>
+      </div>
+    </section>
+
+    <section class="quiet">
+      <h2>{t.quiet.title}</h2>
+      <ul>{t.quiet.points.map((p) => <li set:html={p} />)}</ul>
+    </section>
+
+    <Faq {...t.faq} />
+
+    <section class="cta">
+      <h2>{t.tagline}</h2>
+      <StoreButton {...button} />
+      <p>{t.requires}</p>
+    </section>
+  </main>
+
+  <Fragment slot="footer"><FooterLinks page="mutemi-app" locale={locale} /></Fragment>
+</Base>

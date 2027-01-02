@@ -4,7 +4,7 @@ import { pathsOf, text, url } from '../../i18n';
 export const getStaticPaths = () => pathsOf('home');
 const { locale } = Astro.props;
 const t = text('home', locale);
-// MuteMi is in unpublished/ until the App Store release.
+// MuteMi is not here until its App Store release. Its page is online: src/pages/[...lang]/mutemi-app/.
 const apps = [
   { page: 'blocked-by-square', name: 'BlockedBySquare', logo: '/blocked-by-square/logo.png' },
   { page: 'shan-shui', name: 'Shan Shui Animated Wallpaper', logo: '/shan-shui/logo.png' },

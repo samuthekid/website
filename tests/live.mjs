@@ -47,6 +47,7 @@ console.log(`Live: all ${total} files are there`);
 // Other repos are not changed from here, so these are only warnings.
 for (const app of readdirSync('dist').filter((f) => f !== '404.html' && readdirSync('dist', { recursive: true }).includes(`${f}/privacy.html`) && existsSync(`dist/${f}/index.html`))) {
   const repo = readFileSync(`dist/${app}/index.html`, 'utf8').match(/github\.com\/samuthekid\/([\w.-]+)"/)?.[1];
+  if (!repo) continue; // MuteMi has no public repo.
   const get = (path, accept) => fetch(`${API}/${repo}${path}`, { headers: { accept } }).then((r) => (r.ok ? r.text() : '')).catch(() => '');
   const about = JSON.parse((await get('', 'application/json')) || '{}');
   const readme = await get('/readme', 'application/vnd.github.raw');

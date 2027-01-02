@@ -1,0 +1,97 @@
+{
+  "title": "MuteMi : coupez tous les micros du Mac avec ⌘F5",
+  "description": "MuteMi est une app gratuite pour la barre des menus du Mac qui coupe tous les micros à la fois avec ⌘F5. L’icône devient rouge quand les micros sont coupés.",
+  "tagline": "Tous les micros. Un seul raccourci.",
+  "store": [
+    "Télécharger dans le",
+    "Mac App Store"
+  ],
+  "soon": "Bientôt dans le",
+  "requires": "Nécessite macOS 14 ou version ultérieure. L’app est en anglais.",
+  "free": "Gratuit",
+  "full": "Nécessite la Full Version, un achat unique",
+  "mute": {
+    "title": "Un raccourci, tous les micros",
+    "text": "Appuyez sur ⌘F5 dans n’importe quelle app, ou utilisez le menu. MuteMi coupe tous les micros du Mac, pas seulement celui par défaut. L’icône de la barre des menus reste rouge tant que les micros sont coupés. Un micro branché entre-temps est coupé lui aussi.",
+    "alt": "Le menu de MuteMi sous une icône de micro rouge, avec Unmute, Sound Input Settings, MuteMi Settings et Quit"
+  },
+  "mics": {
+    "title": "Tous vos micros dans le menu",
+    "text": "Voyez tous les micros connectés, cliquez sur l’un d’eux pour en faire le micro par défaut, et réglez le volume de chacun avec son propre curseur.",
+    "alt": "Le menu de MuteMi avec une liste de deux micros, chacun avec un curseur de volume"
+  },
+  "notes": {
+    "title": "Soyez averti des changements",
+    "text": "Recevez une notification quand vous coupez les micros, quand vous les réactivez et quand le Mac change de micro.",
+    "alts": [
+      "Notification de MuteMi : Mics Muted",
+      "Notification de MuteMi : Mics Active",
+      "Notification de MuteMi : Input Device Changed, MacBook Pro Microphone"
+    ]
+  },
+  "plans": {
+    "title": "Gratuit et Full Version",
+    "free": [
+      "Couper et réactiver tous les micros avec ⌘F5 ou depuis le menu",
+      "Icône rouge tant que les micros sont coupés",
+      "Les nouveaux micros sont coupés eux aussi",
+      "Ouverture avec la session, si vous le souhaitez"
+    ],
+    "full": [
+      "Liste des micros, et un clic pour changer celui par défaut",
+      "Volume de chaque micro",
+      "Notifications quand vous coupez, réactivez ou changez de micro"
+    ],
+    "note": "Un achat dans l’app, à vous pour toujours. Sans abonnement et sans compte."
+  },
+  "quiet": {
+    "title": "Discrète et privée",
+    "points": [
+      "<strong>Aucun son.</strong> MuteMi n’enregistre et n’écoute jamais le son.",
+      "<strong>Aucune donnée.</strong> Pas de compte, pas de suivi, pas de statistiques.",
+      "<strong>Aucun accès spécial.</strong> MuteMi ne demande ni Accessibilité ni Surveillance de l’entrée.",
+      "<strong>Internet inutile.</strong> Sauf pour acheter ou restaurer la Full Version."
+    ]
+  },
+  "faq": {
+    "title": "Questions et réponses",
+    "items": [
+      [
+        "Qu’est-ce que MuteMi ?",
+        "MuteMi est une app de la barre des menus du Mac qui coupe et réactive tous les micros en même temps. Appuyez sur ⌘F5 ou utilisez son menu. L’icône reste rouge tant que les micros sont coupés."
+      ],
+      [
+        "Comment couper tous les micros de mon Mac à la fois ?",
+        "Installez MuteMi et appuyez sur ⌘F5. MuteMi coupe tous les micros connectés, dans toutes les apps. Appuyez de nouveau sur ⌘F5 pour les réactiver."
+      ],
+      [
+        "MuteMi est-elle gratuite ?",
+        "Oui. MuteMi est gratuite, et couper tous les micros aussi. La liste des micros, le volume de chacun et les notifications nécessitent la MuteMi Full Version, un achat unique dans l’app."
+      ],
+      [
+        "Combien coûte la MuteMi Full Version ?",
+        "Le prix de la MuteMi Full Version dépend du pays, et l’app l’affiche avant l’achat. Vous payez une seule fois : il n’y a ni abonnement ni compte."
+      ],
+      [
+        "J’ai acheté MuteMi 1.0. Dois-je payer à nouveau ?",
+        "Non. Si vous avez acheté MuteMi 1.0, vous avez la Full Version dans MuteMi 1.1 sans rien payer de plus."
+      ],
+      [
+        "MuteMi coupe-t-elle un micro branché plus tard ?",
+        "Oui. Si vous branchez un micro pendant que MuteMi a coupé les autres, MuteMi le coupe aussi."
+      ],
+      [
+        "MuteMi fonctionne-t-elle sans internet ?",
+        "Oui. Une fois installée, MuteMi fonctionne sans internet. Une connexion est nécessaire seulement pour acheter ou restaurer la Full Version."
+      ],
+      [
+        "MuteMi écoute-t-elle mon micro ou collecte-t-elle des données ?",
+        "Non. MuteMi n’enregistre et n’écoute jamais le son, et ne collecte aucune donnée. Elle change seulement l’état muet, le volume et le micro par défaut du Mac."
+      ],
+      [
+        "De quoi MuteMi a-t-elle besoin ?",
+        "MuteMi nécessite macOS 14 ou version ultérieure, sur un Mac Intel ou Apple silicon. Elle ne demande pas l’accès à Accessibilité ni à Surveillance de l’entrée. Ses menus sont en anglais."
+      ]
+    ]
+  }
+}

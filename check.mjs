@@ -42,18 +42,22 @@ for (const file of pages) {
   if (!footer.includes(`href="/${prefix && `${prefix}/`}"`) && !footer.includes('href="../"')) fail('no link to the home page in the footer');
 
   const links = [...html.matchAll(DOWNLOAD)].map((m) => ({ to: m[1], at: m.index }));
-  // The policy of an app can be online before its page. It has no button until then.
-  if (page.endsWith('/privacy.html') && existsSync(`dist/${file.replace('privacy.html', 'index.html')}`)) {
+  if (page.endsWith('/privacy.html')) {
     const app = readFileSync(`dist/${file.replace('privacy.html', 'index.html')}`, 'utf8');
-    if (!links.some((l) => l.at > html.lastIndexOf('<h2') && app.includes(`href="${l.to}"`))) fail('no download button at the end, or not to the address of the app page');
+    if (app.includes('data-soon')) { if (links.length) fail('has a download button, but the app is not released'); }
+    else if (!links.some((l) => l.at > html.lastIndexOf('<h2') && app.includes(`href="${l.to}"`))) fail('no download button at the end, or not to the address of the app page');
   }
   if (page.endsWith('/index.html')) {
     const address = page.replace('index.html', '');
-    if (!llms.includes(`${SITE}/${address}`)) fail('is not in public/llms.txt');
-    if (!home.includes(`href="/${address}"`)) fail('has no card on the home page');
+    // An app that is not released: its buttons have no address, and the home page and llms.txt do not show it.
+    const soon = html.includes('data-soon');
+    if (soon && links.length) fail('has a download address, but also a button for an app that is not released');
+    if (llms.includes(`${SITE}/${address}`) === soon) fail(soon ? 'is in public/llms.txt before the release' : 'is not in public/llms.txt');
+    if (home.includes(`href="/${address}"`) === soon) fail(soon ? 'has a card on the home page before the release' : 'has no card on the home page');
     if (!existsSync(`dist/${address}privacy.html`)) fail('has no privacy policy');
     const faq = html.match(/<section class="faq"[\s\S]*?<\/section>/)?.[0] ?? '';
     if (faq.split('<h3').length < 6) fail('needs at least 5 questions and answers (Faq.astro)');
+    if (soon) links.push(...[...html.matchAll(/data-soon/g)].map((m) => ({ at: m.index })));
     const firstH2 = html.indexOf('<h2');
     const lastH2 = html.lastIndexOf('<h2');
     if (!links.some((l) => l.at < firstH2)) fail('no download button in the hero');

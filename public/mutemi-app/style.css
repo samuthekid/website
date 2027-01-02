@@ -1,0 +1,53 @@
+/* Tokens, base layout, .store-btn, .card, .faq and footer live in ../shared/shared.css.
+   MuteMi is dark like its icon, with the red of the muted icon. */
+:root { --accent: #c9251b; }
+@media (prefers-color-scheme: dark) { :root { --accent: #ff7a72; } }
+
+h2 { font-size: 1.5rem; margin: 0 0 12px; }
+
+.hero { text-align: center; padding: 72px 24px 56px; background: #0b0c12; color: #f5f5f7; --btn-bg: #fff; --btn-text: #000; }
+.logo { width: 128px; height: 128px; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; margin: 12px 0 8px; }
+.tagline { font-size: clamp(1.1rem, 3vw, 1.4rem); margin: 0 0 28px; }
+.requires { margin: 20px 0 0; font-size: 0.95rem; color: #c7c7cc; }
+
+/* Text next to a picture; one column on a phone. */
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; padding: 48px 0; }
+.row:nth-child(even) figure { order: -1; }
+.row p { color: var(--text-soft); font-size: 1.05rem; margin: 0; }
+.row figure { margin: 0; display: grid; gap: 12px; }
+.row img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.row figcaption { color: var(--text-soft); font-size: 0.9rem; text-align: center; }
+.row .badge { margin-bottom: 8px; font-size: 0.9rem; font-weight: 600; color: var(--text); }
+.row .full { color: var(--accent); }
+
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 48px 0; }
+.plans h2 { grid-column: 1 / -1; text-align: center; }
+.plans .card { padding: 24px; box-shadow: none; }
+.plans h3 { margin: 0 0 8px; font-size: 1.15rem; }
+.plans ul { margin: 0; padding-left: 1.2em; }
+.plans li { padding: 4px 0; }
+.plans p { margin: 12px 0 0; color: var(--text-soft); }
+
+.quiet { max-width: 680px; margin: 0 auto; padding: 48px 0; }
+.quiet h2 { text-align: center; }
+.quiet ul { list-style: none; margin: 0; padding: 0; }
+.quiet li { padding: 10px 0; color: var(--text-soft); }
+.quiet strong { color: var(--text); }
+
+.cta { text-align: center; padding: 48px 0 72px; }
+.cta h2 { margin-bottom: 20px; }
+.cta p { color: var(--text-soft); margin: 16px 0 0; }
+footer a { display: inline-block; padding: 12px 4px; }
+
+@media (max-width: 720px) {
+  .row, .plans { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+  .row:nth-child(even) figure { order: 0; }
+}
+/* Phone on its side: keep the download button in the first screen. */
+@media (max-height: 500px) {
+  .hero { padding: 20px 16px; }
+  .logo { width: 72px; height: 72px; }
+  .hero h1 { margin: 4px 0; }
+  .tagline { margin-bottom: 16px; }
+}

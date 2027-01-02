@@ -1,0 +1,97 @@
+{
+  "title": "MuteMi: mute every microphone on your Mac with ⌘F5",
+  "description": "MuteMi is a free Mac menu bar app that mutes every microphone at once with ⌘F5. The icon turns red, so you always know when you are muted.",
+  "tagline": "Mute every mic. One keystroke.",
+  "store": [
+    "Download on the",
+    "Mac App Store"
+  ],
+  "soon": "Coming soon to the",
+  "requires": "Requires macOS 14 or later. The app is in English.",
+  "free": "Free",
+  "full": "Needs the Full Version, a one-time purchase",
+  "mute": {
+    "title": "One shortcut, every microphone",
+    "text": "Press ⌘F5 in any app, or use the menu. MuteMi mutes all the microphones of your Mac, not only the default one. The menu bar icon turns red while you are muted. A microphone that you connect in the meantime is muted too.",
+    "alt": "The MuteMi menu under a red microphone icon, with Unmute, Sound Input Settings, MuteMi Settings and Quit"
+  },
+  "mics": {
+    "title": "All your microphones in the menu",
+    "text": "See every connected microphone, click one to make it the default, and set the volume of each one with its own slider.",
+    "alt": "The MuteMi menu with a list of two microphones, each with a volume slider"
+  },
+  "notes": {
+    "title": "Know when something changes",
+    "text": "Get a notification when you mute, when you unmute, and when your Mac changes to another microphone.",
+    "alts": [
+      "Notification from MuteMi: Mics Muted",
+      "Notification from MuteMi: Mics Active",
+      "Notification from MuteMi: Input Device Changed, MacBook Pro Microphone"
+    ]
+  },
+  "plans": {
+    "title": "Free and Full Version",
+    "free": [
+      "Mute and unmute all microphones with ⌘F5 or from the menu",
+      "Red icon while you are muted",
+      "New microphones are muted too while you are muted",
+      "Open at Login, if you want it"
+    ],
+    "full": [
+      "List of microphones, and a click to change the default",
+      "Volume of each microphone",
+      "Notifications when you mute, unmute or change microphone"
+    ],
+    "note": "One purchase inside the app, yours forever. No subscription and no account."
+  },
+  "quiet": {
+    "title": "Quiet and private",
+    "points": [
+      "<strong>No audio.</strong> MuteMi never records or listens to audio.",
+      "<strong>No data.</strong> No account, no tracking and no analytics.",
+      "<strong>No special access.</strong> MuteMi does not ask for Accessibility or Input Monitoring.",
+      "<strong>No internet needed.</strong> Only to buy or restore the Full Version."
+    ]
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": [
+      [
+        "What is MuteMi?",
+        "MuteMi is a menu bar app for Mac that mutes and unmutes every microphone at the same time. Press ⌘F5 or use its menu. The icon turns red while the microphones are muted."
+      ],
+      [
+        "How do I mute all the microphones on my Mac at once?",
+        "Install MuteMi and press ⌘F5. MuteMi mutes every connected microphone, in all apps. Press ⌘F5 again to unmute them."
+      ],
+      [
+        "Is MuteMi free?",
+        "Yes. MuteMi is free to download, and muting all microphones is free. The list of microphones, the volume of each one and the notifications need the MuteMi Full Version, a one-time purchase inside the app."
+      ],
+      [
+        "How much does the MuteMi Full Version cost?",
+        "The price of the MuteMi Full Version depends on your country, and the app shows it before you buy. You pay once: there is no subscription and no account."
+      ],
+      [
+        "I bought MuteMi 1.0. Do I have to pay again?",
+        "No. If you bought MuteMi 1.0, you have the Full Version in MuteMi 1.1 at no extra cost."
+      ],
+      [
+        "Does MuteMi mute a microphone that I connect later?",
+        "Yes. When you connect a microphone while MuteMi is muted, MuteMi mutes that microphone too."
+      ],
+      [
+        "Does MuteMi work without internet?",
+        "Yes. After the installation, MuteMi works without internet. It needs a connection only to buy or restore the Full Version."
+      ],
+      [
+        "Does MuteMi listen to my microphone or collect data?",
+        "No. MuteMi never records or listens to audio, and it collects no data. It only changes the mute state, the volume and the default microphone of your Mac."
+      ],
+      [
+        "What does MuteMi need?",
+        "MuteMi needs macOS 14 or later, on a Mac with Intel or Apple silicon. It does not ask for Accessibility or Input Monitoring access. Its menus are in English."
+      ]
+    ]
+  }
+}

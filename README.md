@@ -11,7 +11,6 @@ A push to `main` starts the deploy: Cloudflare Workers builds the site and serve
 - `public/` — files copied as they are: styles, scripts, logos, privacy policies (English only), `robots.txt`, `llms.txt`
 - `sources/human-entertainer/` — original images and fonts of that page (not published)
 - `sources/share/` — the design of the pictures of shared links; `render.sh` makes the `share.jpg` files in `public/`
-- `unpublished/mutemi-app/` — the MuteMi page, out of the site for now
 - `sitemap.mjs`, `lastmod.json` — the sitemap, with the date of the last text change of each page (commit `lastmod.json`)
 - `tests/` — the tests that `.githooks/pre-push` runs before a push to `main`. A failed test stops the push (`npm install` turns the hook on)
 - `.claude/skills/app-page/` — the process to add or change a page, step by step

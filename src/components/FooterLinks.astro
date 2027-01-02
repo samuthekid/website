@@ -1,8 +1,8 @@
 ---
 // The links in the footer of an app page: home page, source code, privacy policy, support.
 import { text, url, type Locale } from '../i18n';
-interface Props { page: string; locale: Locale; repo: string }
+interface Props { page: string; locale: Locale; /** Without a public repo, the support link goes to /<page>/support. */ repo?: string }
 const { page, locale, repo } = Astro.props;
 const c = text('common', locale);
 ---
-<a href={url('home', locale)}>samuapps.dev</a><span class="dot">·</span><a href={repo}>GitHub</a><span class="dot">·</span><a href={`/${page}/privacy`} hreflang="en">{c.privacy}</a><span class="dot">·</span><a href={`${repo}/issues`}>{c.support}</a><span class="dot">·</span><span>© 2026 Samuel</span>
+<a href={url('home', locale)}>samuapps.dev</a><span class="dot">·</span>{repo && <><a href={repo}>GitHub</a><span class="dot">·</span></>}<a href={`/${page}/privacy`} hreflang="en">{c.privacy}</a><span class="dot">·</span><a href={repo ? `${repo}/issues` : `/${page}/support`}>{c.support}</a><span class="dot">·</span><span>© 2026 Samuel</span>

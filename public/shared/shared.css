@@ -78,7 +78,7 @@ main {
   transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
-.store-btn:hover { transform: translateY(-2px); opacity: 0.92; }
+a.store-btn:hover { transform: translateY(-2px); opacity: 0.92; }
 
 .store-btn__apple {
   width: 26px;

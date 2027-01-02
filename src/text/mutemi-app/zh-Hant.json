@@ -1,0 +1,97 @@
+{
+  "title": "MuteMi：按 ⌘F5 將 Mac 的所有麥克風靜音",
+  "description": "MuteMi 是一款免費的 Mac 選單列 App，按 ⌘F5 即可一次將所有麥克風靜音。靜音時圖像會變紅，一眼就能看出。",
+  "tagline": "所有麥克風，一鍵靜音。",
+  "store": [
+    "下載請前往",
+    "Mac App Store"
+  ],
+  "soon": "即將登上",
+  "requires": "需要 macOS 14 或以上版本。App 介面為英文。",
+  "free": "免費",
+  "full": "需要 Full Version（一次性購買）",
+  "mute": {
+    "title": "一個快速鍵，所有麥克風",
+    "text": "在任何 App 中按 ⌘F5，或使用選單。MuteMi 會將 Mac 的所有麥克風靜音，而不只是預設的那一個。靜音期間，選單列圖像會保持紅色。此時新連接的麥克風也會靜音。",
+    "alt": "紅色麥克風圖像下方的 MuteMi 選單，包含 Unmute、Sound Input Settings、MuteMi Settings 和 Quit"
+  },
+  "mics": {
+    "title": "選單裡的所有麥克風",
+    "text": "查看所有已連接的麥克風，按一下即可設為預設，並用各自的滑桿調整每個麥克風的音量。",
+    "alt": "MuteMi 選單，列出兩個麥克風，每個都有音量滑桿"
+  },
+  "notes": {
+    "title": "有變化，馬上知道",
+    "text": "靜音、取消靜音，以及 Mac 切換麥克風時，你都會收到通知。",
+    "alts": [
+      "MuteMi 通知：Mics Muted",
+      "MuteMi 通知：Mics Active",
+      "MuteMi 通知：Input Device Changed，MacBook Pro Microphone"
+    ]
+  },
+  "plans": {
+    "title": "免費功能與 Full Version",
+    "free": [
+      "按 ⌘F5 或透過選單將所有麥克風靜音和取消靜音",
+      "靜音時圖像為紅色",
+      "靜音期間新連接的麥克風也會靜音",
+      "登入時打開（可選）"
+    ],
+    "full": [
+      "麥克風列表，按一下即可切換預設麥克風",
+      "每個麥克風的音量",
+      "靜音、取消靜音或切換麥克風時的通知"
+    ],
+    "note": "在 App 內購買一次，永久使用。無需訂閱，無需帳號。"
+  },
+  "quiet": {
+    "title": "安靜，且重視隱私",
+    "points": [
+      "<strong>不碰音訊。</strong>MuteMi 從不錄製或監聽音訊。",
+      "<strong>不收集資料。</strong>沒有帳號，沒有追蹤，沒有統計分析。",
+      "<strong>無需特殊權限。</strong>MuteMi 不會要求「輔助使用」或「輸入監控」權限。",
+      "<strong>無需網路。</strong>只有購買或回復 Full Version 時才需要。"
+    ]
+  },
+  "faq": {
+    "title": "常見問題",
+    "items": [
+      [
+        "MuteMi 是什麼？",
+        "MuteMi 是一款 Mac 選單列 App，可同時將所有麥克風靜音和取消靜音。按 ⌘F5 或使用選單即可。麥克風靜音期間，圖像會保持紅色。"
+      ],
+      [
+        "如何一次將 Mac 的所有麥克風靜音？",
+        "安裝 MuteMi，然後按 ⌘F5。MuteMi 會在所有 App 中將所有已連接的麥克風靜音。再按一次 ⌘F5 即可取消靜音。"
+      ],
+      [
+        "MuteMi 免費嗎？",
+        "是的。MuteMi 免費，將所有麥克風靜音也免費。麥克風列表、每個麥克風的音量和通知需要 MuteMi Full Version，可在 App 內一次性購買。"
+      ],
+      [
+        "MuteMi Full Version 多少錢？",
+        "MuteMi Full Version 的價格因國家或地區而異，購買前 App 會顯示價格。只需付款一次，沒有訂閱，也不需要帳號。"
+      ],
+      [
+        "我買過 MuteMi 1.0，需要再付一次錢嗎？",
+        "不需要。如果你購買過 MuteMi 1.0，在 MuteMi 1.1 中無需額外付費即可使用 Full Version。"
+      ],
+      [
+        "MuteMi 會將之後連接的麥克風靜音嗎？",
+        "會。在 MuteMi 靜音期間連接麥克風時，MuteMi 也會將該麥克風靜音。"
+      ],
+      [
+        "MuteMi 沒有網路能用嗎？",
+        "能。安裝後，MuteMi 無需網路即可使用。只有購買或回復 Full Version 時才需要網路。"
+      ],
+      [
+        "MuteMi 會監聽我的麥克風或收集資料嗎？",
+        "不會。MuteMi 從不錄製或監聽音訊，也不收集資料。它只更改 Mac 的靜音狀態、音量和預設麥克風。"
+      ],
+      [
+        "MuteMi 需要什麼？",
+        "MuteMi 需要 macOS 14 或以上版本，以及搭載 Intel 或 Apple 晶片的 Mac。它不會要求「輔助使用」或「輸入監控」權限。選單為英文。"
+      ]
+    ]
+  }
+}

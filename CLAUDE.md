@@ -21,6 +21,7 @@ To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md
 
 - One download button in the hero and another one at the end of the page. Both go to the same address. (checked)
 - The download buttons start the download at once: the App Store, or the file of the latest official release, `https://github.com/samuthekid/<repo>/releases/latest/download/<file>`. Never the releases page of GitHub. (checked)
+- An app that is not released can have its page online. Its buttons go nowhere (`StoreButton` without `href`), its policy has no button, and the home page and `llms.txt` do not show it. (checked)
 - The hero download button is visible without a scroll, on phones too.
 - A section with at least 5 questions and answers near the end, always with `src/components/Faq.astro`. (checked)
   - Write for people first. Google and AI services quote single answers, so each one must make sense alone: name the app, not "it".
@@ -28,7 +29,7 @@ To add or change a page, follow the process in `.claude/skills/app-page/SKILL.md
   - Answer in the first sentence. Use 2 to 4 short sentences with exact facts: versions, price, shortcuts, supported tools.
   - Cover what the app is, its price, what it needs, its privacy and what makes it different.
   - Keep the facts the same as in the app, in `llms.txt` and in the privacy policy.
-- A privacy policy, in English only. It ends with a download button for the same address. Its text is formal, also when the app page is playful. The policy can be online before the app page: it has no button until then. (checked)
+- A privacy policy, in English only. It ends with a download button for the same address. Its text is formal, also when the app page is playful. (checked)
 
 - The GitHub repo of each app links to its page here, in the README and in the About box (description and website). Do not change another repo from here: check it, and tell the user what is missing.
 

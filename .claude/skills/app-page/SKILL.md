@@ -22,7 +22,7 @@ Do not ask again about a choice in "Already decided".
 | Share picture | Drawn for the project | A screenshot of the page is not accepted |
 | Lighthouse | 100 in everything, on 3 devices | 99 is not ready |
 | App version | The page can describe a version that waits for App Store approval, when the user says so | |
-| App that is not released | Its page goes to `unpublished/`, out of the site | |
+| App that is not released | Its page can be online, with buttons that go nowhere and no card on the home page | The App Store needs the privacy and support pages before the release |
 
 ## 1. Research
 
